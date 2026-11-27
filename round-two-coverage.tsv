@@ -1,0 +1,35 @@
+tool	status	verification
+Organise pages	Paired outputs checked	Mixed-page reorder; page geometry and destinations
+Extract pages	Paired outputs checked	Page selection; internal links within subset
+Remove pages	Paired outputs checked	Page count; surviving bookmarks
+Booklet	Paired outputs checked	Imposition and duplex sequence
+View PDF	Not run	First page; search; zoom; keyboard
+Compare PDFs	Paired outputs checked	Known small visual and text changes
+View metadata	Not run	Unicode title; dates; page sizes
+Annotate PDF	Not run	Freehand and shapes; reopen as annotations
+Make fillable	Not run	Types; field names; widgets; interactive reopen
+Page numbers	Paired outputs checked	Numbering offset; position on rotated pages
+Bates numbering	Paired outputs checked	Prefix, sequence and padding
+Watermark	Paired outputs checked	Opacity and placement; original text searchable
+Stamp	Not run	Appearance; print placement
+Crop PDF	Not run	CropBox on rotated pages; print view
+Flatten PDF	Paired outputs checked	Appearances preserved; field interactivity removed
+Redact PDF	Not run	Remove synthetic canary from saved content and metadata
+Workflow presets	Not run	Repeat an equivalent multi-step document pipeline
+Images to PDF	Paired outputs checked	Order; transparency; EXIF orientation
+JPG to PDF	Paired outputs checked	Color and orientation; image fidelity
+PDF to JPG	Paired outputs checked	Resolution; color; rotation
+PDF to PNG	Paired outputs checked	Resolution; alpha; rotation
+PDF to SVG	Not run	Vector/text semantics and independent render
+Extract images	Paired outputs checked	Embedded assets and image masks
+PDF to Excel	Paired outputs checked	Cells; merged headers; numerical values
+Extract tables	Paired outputs checked	Headers; rows; values; formats
+Repair	One or both exports blocked	Benign malformed xref recovery; output validity
+Protect	Paired outputs checked	Open with test password; content preservation
+Unlock	Paired outputs checked	Correct test password; successful reopen
+Handwritten signature	Not run	Appearance placement and output structure
+Digital signature	Not run	Generated test identity; independent validation
+Validate signature	Not run	Valid and changed synthetic signed PDFs
+Remove metadata	Paired outputs checked	Info and XMP removal; preserved pages
+Sanitize PDF	Paired outputs checked	Remove synthetic metadata and comments
+PDF/A	Paired outputs checked	Validate PDF/A-2b with veraPDF; text and pixels

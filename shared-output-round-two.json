@@ -1,0 +1,1053 @@
+[
+  {
+    "tool": "Organise pages",
+    "pareRoute": "#organise:tabOrganise",
+    "bentoRoute": "organize-pdf",
+    "pare": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "container": "pdf",
+        "bytes": 1212,
+        "sha256": "b1d7fe2a2e8180217e129b5d198bde37a2c0d92d3ea61a0ff0d4fb6064d4dde1",
+        "inputs": [
+          "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a"
+        ],
+        "checks": {
+          "reversedPageOrder": true,
+          "pageGeometryRetained": true
+        }
+      }
+    },
+    "bento": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "container": "pdf",
+        "bytes": 1162,
+        "sha256": "8d5170ad7098f102a6457d5e671abbbcece48e35e1b7f782302371b35b5e77cc",
+        "inputs": [
+          "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a"
+        ],
+        "checks": {
+          "reversedPageOrder": true,
+          "pageGeometryRetained": true
+        }
+      }
+    },
+    "verification": "Mixed-page reorder; page geometry and destinations"
+  },
+  {
+    "tool": "Extract pages",
+    "pareRoute": "#organise:tabOrganise",
+    "bentoRoute": "extract-pages",
+    "pare": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "container": "pdf",
+        "bytes": 918,
+        "sha256": "ceb864b405657aa5a2a5fcbced570dab204af875f4e1dcc95f6d575d4dc0cb57",
+        "inputs": [
+          "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a"
+        ],
+        "checks": {
+          "secondPageOnly": true,
+          "pageGeometryRetained": true
+        }
+      }
+    },
+    "bento": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "container": "zip",
+        "bytes": 1009,
+        "sha256": "ea5cc33ccc6b9b87c351acd1e3716c2fd122f08903aa3c5769ec75b58eb4a55b",
+        "inputs": [
+          "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a"
+        ],
+        "checks": {
+          "secondPageOnly": true,
+          "pageGeometryRetained": true
+        }
+      }
+    },
+    "verification": "Page selection; internal links within subset"
+  },
+  {
+    "tool": "Remove pages",
+    "pareRoute": "#organise:tabOrganise",
+    "bentoRoute": "delete-pages",
+    "pare": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "bytes": 918,
+        "sha256": "06044d9b92c68362dcc2d2e1fd151bc1ef3ec36996de4be785525d9b66ba372e",
+        "inputs": [
+          "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a"
+        ],
+        "checks": {
+          "secondPageOnly": true,
+          "pageGeometryRetained": true
+        }
+      }
+    },
+    "bento": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "bytes": 871,
+        "sha256": "c00f2793771369c78ceb4caf660be2f4145563ad55c4a8ce7ad0606e02dc8ede",
+        "inputs": [
+          "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a"
+        ],
+        "checks": {
+          "secondPageOnly": true,
+          "pageGeometryRetained": true
+        }
+      }
+    },
+    "verification": "Page count; surviving bookmarks"
+  },
+  {
+    "tool": "Booklet",
+    "pareRoute": "#handout:tabHandout",
+    "bentoRoute": "pdf-booklet",
+    "pare": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "container": "pdf",
+        "bytes": 2512,
+        "sha256": "b0081b29d5da19735c1e0160f8c78dd03793148418a3cefcab4a74f8f490f40d",
+        "inputs": [
+          "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a"
+        ],
+        "checks": {
+          "twoSheetSides": true,
+          "originalWordsRetained": true
+        }
+      }
+    },
+    "bento": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "container": "pdf",
+        "bytes": 2507,
+        "sha256": "c8fdaaff625a6c44a17336bf1734b8379191f3e01ddcf2931cee4e8974cd0b48",
+        "inputs": [
+          "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a"
+        ],
+        "checks": {
+          "twoSheetSides": true,
+          "originalWordsRetained": true
+        }
+      }
+    },
+    "verification": "Imposition and duplex sequence"
+  },
+  {
+    "tool": "JPG to PDF",
+    "pareRoute": "#imagepdf:tabImagePdf",
+    "bentoRoute": "jpg-to-pdf",
+    "pare": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "container": "pdf",
+        "bytes": 2962,
+        "sha256": "5e829daa873c7d9397ad76c9fb1c7c373828e066bdd9bbdd9b675728aee1b541",
+        "inputs": [
+          "6b2352353cf75b84a02ac22f837aa30834e16bee4bc6c7c0e033f2b09c76ecde"
+        ],
+        "checks": {
+          "onePage": true,
+          "imagePresent": true
+        }
+      }
+    },
+    "bento": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "container": "pdf",
+        "bytes": 2664,
+        "sha256": "4996070b3ca45cb7678d74b252aa7812281effe69da081889b5ce64777f50490",
+        "inputs": [
+          "6b2352353cf75b84a02ac22f837aa30834e16bee4bc6c7c0e033f2b09c76ecde"
+        ],
+        "checks": {
+          "onePage": true,
+          "imagePresent": true
+        }
+      }
+    },
+    "verification": "Color and orientation; image fidelity"
+  },
+  {
+    "tool": "PDF to JPG",
+    "pareRoute": "#images:tabImages",
+    "bentoRoute": "pdf-to-jpg",
+    "pare": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "bytes": 20573,
+        "sha256": "19f10d1fbd0edcfcd835f7d131c2c63dd4679365e417d75d27c1b97b57fbb752",
+        "inputs": [
+          "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a"
+        ],
+        "checks": {
+          "twoImages": true,
+          "requestedFormat": false
+        },
+        "images": [
+          {
+            "format": "PNG",
+            "size": [
+              1556,
+              1833
+            ]
+          },
+          {
+            "format": "PNG",
+            "size": [
+              1556,
+              1833
+            ]
+          }
+        ]
+      }
+    },
+    "bento": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "bytes": 39273,
+        "sha256": "3cde215317ecc210d0aa63cd92fb1d17d7dd0df0cbb6cb568f97340548e315b3",
+        "inputs": [
+          "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a"
+        ],
+        "checks": {
+          "twoImages": true,
+          "requestedFormat": true
+        },
+        "images": [
+          {
+            "format": "JPEG",
+            "size": [
+              1120,
+              1320
+            ]
+          },
+          {
+            "format": "JPEG",
+            "size": [
+              1120,
+              1320
+            ]
+          }
+        ]
+      }
+    },
+    "verification": "Resolution; color; rotation"
+  },
+  {
+    "tool": "PDF to PNG",
+    "pareRoute": "#images:tabImages",
+    "bentoRoute": "pdf-to-png",
+    "pare": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "bytes": 20573,
+        "sha256": "df5c6a09bd28d2d99644465d4b96c2714882fe88acdbc18a6800ce58558880ae",
+        "inputs": [
+          "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a"
+        ],
+        "checks": {
+          "twoImages": true,
+          "requestedFormat": true
+        },
+        "images": [
+          {
+            "format": "PNG",
+            "size": [
+              1556,
+              1833
+            ]
+          },
+          {
+            "format": "PNG",
+            "size": [
+              1556,
+              1833
+            ]
+          }
+        ]
+      }
+    },
+    "bento": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "bytes": 93185,
+        "sha256": "c8cf4564542fa88f42897adcbfb30aac3cb2f175cbb679c95b4253f2e9d7b21e",
+        "inputs": [
+          "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a"
+        ],
+        "checks": {
+          "twoImages": true,
+          "requestedFormat": true
+        },
+        "images": [
+          {
+            "format": "PNG",
+            "size": [
+              1120,
+              1320
+            ]
+          },
+          {
+            "format": "PNG",
+            "size": [
+              1120,
+              1320
+            ]
+          }
+        ]
+      }
+    },
+    "verification": "Resolution; alpha; rotation"
+  },
+  {
+    "tool": "Remove metadata",
+    "pareRoute": "#details:tabDetails",
+    "bentoRoute": "remove-metadata",
+    "pare": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "bytes": 1106,
+        "sha256": "c95e6bd07da4602aae92f52cec2fce9ecc314fd6da226889efe0d3e3bc9a1611",
+        "inputs": [
+          "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a"
+        ],
+        "checks": {
+          "textMatchesOriginal": true,
+          "geometryMatchesOriginal": true,
+          "titleRemoved": true,
+          "xmpAbsent": true
+        }
+      }
+    },
+    "bento": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "bytes": 1166,
+        "sha256": "f425c86ff1eb3f60f84fc7cc1a00bee3467e75c78334ccff126f6e033ad4dd0d",
+        "inputs": [
+          "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a"
+        ],
+        "checks": {
+          "textMatchesOriginal": true,
+          "geometryMatchesOriginal": true,
+          "titleRemoved": true,
+          "xmpAbsent": true
+        }
+      }
+    },
+    "verification": "Info and XMP removal; preserved pages"
+  },
+  {
+    "tool": "Page numbers",
+    "pareRoute": "#pagetools:tabPages",
+    "bentoRoute": "page-numbers",
+    "pare": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "bytes": 1741,
+        "sha256": "25ac64f59b1f5738acb25e014495fad12afd82808dc2828dc1f99805d4986fc0",
+        "inputs": [
+          "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a"
+        ],
+        "checks": {
+          "pageCountMatches": true,
+          "originalWordsRetained": true,
+          "expectedAddedText": true
+        }
+      }
+    },
+    "bento": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "bytes": 1884,
+        "sha256": "9ee401c45f06437d7cacb43377bd0e5cb95648599ec2aafbdbe14e76d5d9d4f7",
+        "inputs": [
+          "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a"
+        ],
+        "checks": {
+          "pageCountMatches": true,
+          "originalWordsRetained": true,
+          "expectedAddedText": true
+        }
+      }
+    },
+    "verification": "Numbering offset; position on rotated pages"
+  },
+  {
+    "tool": "Bates numbering",
+    "pareRoute": "#pagetools:tabPages",
+    "bentoRoute": "bates-numbering",
+    "pare": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "container": "pdf",
+        "bytes": 1752,
+        "sha256": "503dbce7b582e46c9b79d8eca10c3d1e0e7ddec448e9320e46e4a669049bd1e7",
+        "inputs": [
+          "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a"
+        ],
+        "checks": {
+          "pageCountMatches": true,
+          "originalWordsRetained": true,
+          "expectedAddedText": true
+        }
+      }
+    },
+    "bento": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "container": "pdf",
+        "bytes": 1886,
+        "sha256": "a409730579ccd536f35d6444c24307414b0d0ddbe4f2ccea44d4e3da64ad038d",
+        "inputs": [
+          "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a"
+        ],
+        "checks": {
+          "pageCountMatches": true,
+          "originalWordsRetained": true,
+          "expectedAddedText": true
+        }
+      }
+    },
+    "verification": "Prefix, sequence and padding"
+  },
+  {
+    "tool": "Watermark",
+    "pareRoute": "#stamp:tabStamp",
+    "bentoRoute": "add-watermark",
+    "pare": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "bytes": 1933,
+        "sha256": "37d84fd81888c190e356eef831733233d336f29f389319b9e4c3bc3930f9f29b",
+        "inputs": [
+          "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a"
+        ],
+        "checks": {
+          "pageCountMatches": true,
+          "originalWordsRetained": true,
+          "expectedAddedText": true
+        },
+        "changedRenderedPixels": [
+          6017,
+          6017
+        ]
+      }
+    },
+    "bento": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "bytes": 27185,
+        "sha256": "be57b0586139e7785d1cd7e2f86f764af49160c41ffbcb56b5e64d8d3179d5de",
+        "inputs": [
+          "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a"
+        ],
+        "checks": {
+          "pageCountMatches": true,
+          "originalWordsRetained": true,
+          "expectedAddedText": false
+        },
+        "changedRenderedPixels": [
+          23132,
+          23132
+        ]
+      }
+    },
+    "verification": "Opacity and placement; original text searchable"
+  },
+  {
+    "tool": "Repair",
+    "pareRoute": "#protect:tabProtect",
+    "bentoRoute": "repair-pdf",
+    "pare": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "container": "pdf",
+        "bytes": 1188,
+        "sha256": "be5c793e7e1572be8621f9eaa392911a2f10a310624d20b425dceea04f87efb1",
+        "inputs": [
+          "9d8d5e46421dd75a726aaf290d868c052ff6f0b04d0799724b7c52ee3c14ec76"
+        ],
+        "checks": {
+          "textMatchesOriginal": true,
+          "geometryMatchesOriginal": true
+        }
+      }
+    },
+    "bento": {
+      "opened": true,
+      "output": {
+        "exported": false,
+        "feedback": [
+          "Unable to repair any of the uploaded PDF files."
+        ],
+        "reason": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"download\"\n=========================== logs ===========================\nwaiting for event \"download\"\n============================================================"
+      }
+    },
+    "verification": "Benign malformed xref recovery; output validity"
+  },
+  {
+    "tool": "Protect",
+    "pareRoute": "#protect:tabProtect",
+    "bentoRoute": "protect-pdf",
+    "pare": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "bytes": 1923,
+        "sha256": "c41d4021882f1d639f0416e98087870bc989943eb3bfde0f6d1bcae25b00da3a",
+        "inputs": [
+          "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a"
+        ],
+        "checks": {
+          "encrypted": true,
+          "wrongPasswordRejected": true,
+          "fixturePasswordAccepted": true,
+          "textMatchesOriginal": true,
+          "geometryMatchesOriginal": true
+        }
+      }
+    },
+    "bento": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "bytes": 1923,
+        "sha256": "0524d51da2548268d2bc79bba8686d5afc09449fc1a1f3ffef3f4e59f1e7e727",
+        "inputs": [
+          "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a"
+        ],
+        "checks": {
+          "encrypted": true,
+          "wrongPasswordRejected": true,
+          "fixturePasswordAccepted": true,
+          "textMatchesOriginal": true,
+          "geometryMatchesOriginal": true
+        }
+      }
+    },
+    "verification": "Open with test password; content preservation"
+  },
+  {
+    "tool": "Unlock",
+    "pareRoute": "#protect:tabProtect",
+    "bentoRoute": "unlock-pdf",
+    "pare": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "container": "pdf",
+        "bytes": 1620,
+        "sha256": "12b5f41723282f6a3655b397d3452fc70516b71d1b810422f231661ed5aa24f9",
+        "inputs": [
+          "eb3a9d0f58e0effe9dbf431df65e3e5eba1332dbd60676130d5432e2f9ef295d"
+        ],
+        "checks": {
+          "unencrypted": true,
+          "textMatchesOriginal": true,
+          "geometryMatchesOriginal": true
+        }
+      }
+    },
+    "bento": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "container": "pdf",
+        "bytes": 1479,
+        "sha256": "df50d55298aed620163d20400553e1316c09901fcfea65cee4eeb165d046bf6c",
+        "inputs": [
+          "eb3a9d0f58e0effe9dbf431df65e3e5eba1332dbd60676130d5432e2f9ef295d"
+        ],
+        "checks": {
+          "unencrypted": true,
+          "textMatchesOriginal": true,
+          "geometryMatchesOriginal": true
+        }
+      }
+    },
+    "verification": "Correct test password; successful reopen"
+  },
+  {
+    "tool": "PDF/A",
+    "pareRoute": "#pdfa:tabPdfa",
+    "bentoRoute": "pdf-to-pdfa",
+    "pare": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "container": "pdf",
+        "bytes": 19905,
+        "sha256": "a3d91af9306c6dfcb8a5b29e744a141836ea39bc51bfa8e05e4280d5434596b0",
+        "inputs": [
+          "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a"
+        ],
+        "checks": {
+          "textMatchesOriginal": true,
+          "geometryMatchesOriginal": true
+        },
+        "pdfaClaim": {
+          "part": "2",
+          "conformance": "B"
+        }
+      }
+    },
+    "bento": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "container": "pdf",
+        "bytes": 11917,
+        "sha256": "3c7b9d44ecb7f24cae95d11a9db656b9928804e6bb691a45677ccae7a7c0e9e3",
+        "inputs": [
+          "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a"
+        ],
+        "checks": {
+          "textMatchesOriginal": true,
+          "geometryMatchesOriginal": true
+        },
+        "pdfaClaim": {
+          "part": "2",
+          "conformance": "B"
+        }
+      }
+    },
+    "verification": "Validate PDF/A-2b with veraPDF; text and pixels"
+  },
+  {
+    "tool": "Flatten PDF",
+    "pareRoute": "#protect:tabProtect",
+    "bentoRoute": "flatten-pdf",
+    "pare": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "container": "pdf",
+        "bytes": 1971,
+        "sha256": "66b4338b950a60a51fa9319dd1451ede40910bb6d7b8dbe8f5cca899a76da85f",
+        "inputs": [
+          "bb16795fb9fee9c9717e4c0851b7f0f92cc942a6de2d4a49697faef8de6bf265"
+        ],
+        "checks": {
+          "fieldRemoved": true,
+          "noWidgetAnnotations": true,
+          "originalFormValueIsPageText": true,
+          "geometryMatchesOriginal": true
+        }
+      }
+    },
+    "bento": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "container": "pdf",
+        "bytes": 2036,
+        "sha256": "a30c0abfc936054144dcc79cb907237e654e858b09541243cece4a9e50af2ac6",
+        "inputs": [
+          "bb16795fb9fee9c9717e4c0851b7f0f92cc942a6de2d4a49697faef8de6bf265"
+        ],
+        "checks": {
+          "fieldRemoved": true,
+          "noWidgetAnnotations": true,
+          "originalFormValueIsPageText": true,
+          "geometryMatchesOriginal": true
+        }
+      }
+    },
+    "verification": "Appearances preserved; field interactivity removed"
+  },
+  {
+    "tool": "Images to PDF",
+    "pareRoute": "#imagepdf:tabImagePdf",
+    "bentoRoute": "image-to-pdf",
+    "pare": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "container": "pdf",
+        "bytes": 1063,
+        "sha256": "c1faf190ff85895b5c7bfe4617f33ac485b439ad36eca08014ab750b16285c39",
+        "inputs": [
+          "215e16eecc3e1d5e149353911f4ec3910b84792fdaae62107224e547c357c511"
+        ],
+        "checks": {
+          "onePage": true,
+          "imagePresent": true
+        }
+      }
+    },
+    "bento": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "container": "pdf",
+        "bytes": 2611,
+        "sha256": "3ac94aed611adb7bf05ecfd8c24469addf659e68ba1fc1020cdf00628ec36619",
+        "inputs": [
+          "215e16eecc3e1d5e149353911f4ec3910b84792fdaae62107224e547c357c511"
+        ],
+        "checks": {
+          "onePage": true,
+          "imagePresent": true
+        }
+      }
+    },
+    "verification": "Order; transparency; EXIF orientation"
+  },
+  {
+    "tool": "Extract images",
+    "pareRoute": "#extract-images:extractDialog",
+    "bentoRoute": "extract-images",
+    "pare": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "container": "zip",
+        "bytes": 1024,
+        "sha256": "e5963c0a59d396891cf9da2dcddbd9d2f90f9cf63e09cf0d05da44a15ff4c648",
+        "inputs": [
+          "9c11e45bd632b3a9650b0100c900bf4f66cf2340e969788dde813d0ea9695174"
+        ],
+        "checks": {
+          "embeddedImageFound": true
+        },
+        "images": [
+          {
+            "format": "PNG",
+            "size": [
+              90,
+              60
+            ]
+          },
+          {
+            "format": "PNG",
+            "size": [
+              90,
+              60
+            ]
+          }
+        ]
+      }
+    },
+    "bento": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "container": "zip",
+        "bytes": 937,
+        "sha256": "09e0ec6aef585a134453c51307f6eee2ee407281a26028b985e0280d32057891",
+        "inputs": [
+          "9c11e45bd632b3a9650b0100c900bf4f66cf2340e969788dde813d0ea9695174"
+        ],
+        "checks": {
+          "embeddedImageFound": true
+        },
+        "images": [
+          {
+            "format": "PNG",
+            "size": [
+              90,
+              60
+            ]
+          },
+          {
+            "format": "PNG",
+            "size": [
+              90,
+              60
+            ]
+          },
+          {
+            "format": "PNG",
+            "size": [
+              90,
+              60
+            ]
+          }
+        ]
+      }
+    },
+    "verification": "Embedded assets and image masks"
+  },
+  {
+    "tool": "Sanitize PDF",
+    "pareRoute": "/scrub.html",
+    "bentoRoute": "sanitize-pdf",
+    "pare": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "container": "pdf",
+        "bytes": 1118,
+        "sha256": "fb49c8b3f101d07610a37095faad412a9abf31eb3e067046b807ef467812b3b0",
+        "inputs": [
+          "a8bd46fe1ec75b65babdb70e7ebd15b80ac16a51de04ddb18e939dae1ae1ec02"
+        ],
+        "checks": {
+          "textMatchesOriginal": true,
+          "geometryMatchesOriginal": true,
+          "attachmentRemoved": true,
+          "annotationRemoved": true,
+          "titleRemoved": true
+        }
+      }
+    },
+    "bento": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "container": "pdf",
+        "bytes": 1195,
+        "sha256": "35848603c1ce800aa1a3e2ee780e8e2d22e80966c50199bcfbd17799db0e7823",
+        "inputs": [
+          "a8bd46fe1ec75b65babdb70e7ebd15b80ac16a51de04ddb18e939dae1ae1ec02"
+        ],
+        "checks": {
+          "textMatchesOriginal": true,
+          "geometryMatchesOriginal": true,
+          "attachmentRemoved": true,
+          "annotationRemoved": true,
+          "titleRemoved": true
+        }
+      }
+    },
+    "verification": "Remove synthetic metadata and comments"
+  },
+  {
+    "tool": "PDF to Excel",
+    "pareRoute": "#pdf-excel:tabExcel",
+    "bentoRoute": "pdf-to-excel",
+    "pare": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "container": "zip",
+        "bytes": 3493,
+        "sha256": "14d5042fc22455a3087dcf4be4eb2e5d77bfcb283591d92d1aa7a56d8be853f4",
+        "inputs": [
+          "4ec2ae5518bf385338a0c217ffdb1400b4732ca85379bc1dff807f3ce2bcdaf8"
+        ],
+        "checks": {
+          "completeOrderedTable": true
+        },
+        "cells": [
+          [
+            "Item",
+            "Units",
+            "Total"
+          ],
+          [
+            "Paper",
+            12,
+            36
+          ],
+          [
+            "Ink",
+            4,
+            80
+          ],
+          [
+            "Folders",
+            7,
+            21
+          ]
+        ]
+      }
+    },
+    "bento": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "container": "zip",
+        "bytes": 16248,
+        "sha256": "6044d0bc53ca487d92feb3f49caff5fe7bd533b7cfffac5b63852ecc5b2ccf0a",
+        "inputs": [
+          "4ec2ae5518bf385338a0c217ffdb1400b4732ca85379bc1dff807f3ce2bcdaf8"
+        ],
+        "checks": {
+          "completeOrderedTable": true
+        },
+        "cells": [
+          [
+            "Item",
+            "Units",
+            "Total"
+          ],
+          [
+            "Paper",
+            "12",
+            "36.00"
+          ],
+          [
+            "Ink",
+            "4",
+            "80.00"
+          ],
+          [
+            "Folders",
+            "7",
+            "21.00"
+          ]
+        ]
+      }
+    },
+    "verification": "Cells; merged headers; numerical values"
+  },
+  {
+    "tool": "Extract tables",
+    "pareRoute": "#pdf-excel:tabExcel",
+    "bentoRoute": "extract-tables",
+    "pare": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "container": "csv",
+        "bytes": 67,
+        "sha256": "0bd917b82237503b331867ffb9dd37f57454f5f3861fa024b8d381373e9ab363",
+        "inputs": [
+          "4ec2ae5518bf385338a0c217ffdb1400b4732ca85379bc1dff807f3ce2bcdaf8"
+        ],
+        "checks": {
+          "completeOrderedTable": true
+        },
+        "cells": [
+          [
+            "Item",
+            "Units",
+            "Total"
+          ],
+          [
+            "Paper",
+            "12",
+            "36.00"
+          ],
+          [
+            "Ink",
+            "4",
+            "80.00"
+          ],
+          [
+            "Folders",
+            "7",
+            "21.00"
+          ]
+        ]
+      }
+    },
+    "bento": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "container": "csv",
+        "bytes": 59,
+        "sha256": "6dcec3f4aac0558de0ce7e89570d07329d54800a9fea4cb6d07602bab50b22bb",
+        "inputs": [
+          "4ec2ae5518bf385338a0c217ffdb1400b4732ca85379bc1dff807f3ce2bcdaf8"
+        ],
+        "checks": {
+          "completeOrderedTable": true
+        },
+        "cells": [
+          [
+            "Item",
+            "Units",
+            "Total"
+          ],
+          [
+            "Paper",
+            "12",
+            "36.00"
+          ],
+          [
+            "Ink",
+            "4",
+            "80.00"
+          ],
+          [
+            "Folders",
+            "7",
+            "21.00"
+          ]
+        ]
+      }
+    },
+    "verification": "Headers; rows; values; formats"
+  },
+  {
+    "tool": "Compare PDFs",
+    "pareRoute": "#compare:tabCompare",
+    "bentoRoute": "compare-pdfs",
+    "pare": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "container": "pdf",
+        "bytes": 1993,
+        "sha256": "aa74dfa494106967025c1f820d0e5a6f51e7da5bafe83a249666ebc34f9f5133",
+        "inputs": [
+          "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a",
+          "4c03120eb2156e24012427102c0399c9b5c04bbb20f63a86cb21b198a0ae3fe5"
+        ],
+        "checks": {
+          "twoPages": true,
+          "revisedTextPresent": true
+        },
+        "annotationCount": 1,
+        "searchableWords": 13
+      }
+    },
+    "bento": {
+      "opened": true,
+      "output": {
+        "exported": true,
+        "container": "pdf",
+        "bytes": 1580,
+        "sha256": "259842623282053a47d5bc7cb306b46945a7ca2a1e3a4951da78bee7f257cfaf",
+        "inputs": [
+          "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a",
+          "4c03120eb2156e24012427102c0399c9b5c04bbb20f63a86cb21b198a0ae3fe5"
+        ],
+        "checks": {
+          "twoPages": true,
+          "revisedTextPresent": true
+        },
+        "annotationCount": 0,
+        "searchableWords": 13
+      }
+    },
+    "verification": "Known small visual and text changes"
+  }
+]
