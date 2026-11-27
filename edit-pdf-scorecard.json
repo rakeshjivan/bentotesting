@@ -1,0 +1,1164 @@
+{
+  "bentoRevision": "f1d685bcf607c904f0c6fb385e8048974a2bc8b0",
+  "pareIndexSha256": "83a1448ab26f8aba0dd820ccf9f370083e1bfd08f161544804d7a3d3f7e3fee9",
+  "browser": "158.0.8127.88",
+  "date": "2026-11-28",
+  "inputManifest": [
+    {
+      "id": "paragraph",
+      "before": "Supplier shall delvier all goods.",
+      "after": "Supplier shall deliver all goods.",
+      "keep": "Payment terms remain unchanged.",
+      "second": true,
+      "sha256": "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a",
+      "mask": [
+        33,
+        105,
+        390,
+        148
+      ]
+    },
+    {
+      "id": "numeric-table",
+      "before": "128.00",
+      "after": "136.50",
+      "keep": "Printer service",
+      "table": true,
+      "sha256": "5c411f8d895d5457b5f1bf2ec908dcfdc671fffc0d84ae7929282986df4be91c",
+      "mask": [
+        278,
+        105,
+        376,
+        148
+      ]
+    },
+    {
+      "id": "rotated",
+      "before": "Stock register version 2",
+      "after": "Stock register version 3",
+      "keep": "Inventory summary",
+      "rotation": 90,
+      "sha256": "f9d9565385baeafa5da40b2854de7b8dfb05166982e8ec6cd65e8d6dcc797241",
+      "mask": [
+        505,
+        32,
+        560,
+        325
+      ]
+    },
+    {
+      "id": "widget-link",
+      "before": "Complete this form by Monday.",
+      "after": "Complete this form by Friday.",
+      "keep": "Read the instructions on page two",
+      "second": true,
+      "form": true,
+      "sha256": "bb16795fb9fee9c9717e4c0851b7f0f92cc942a6de2d4a49697faef8de6bf265",
+      "mask": [
+        33,
+        105,
+        390,
+        148
+      ]
+    },
+    {
+      "id": "shaded",
+      "before": "Induction begins at eight.",
+      "after": "Induction begins at nine.",
+      "keep": "Keep this note on the gradient-free panel.",
+      "shade": true,
+      "sha256": "262975b057cabf51617f54c5643000228bd51ea4d46fe192c9499593ba980c85",
+      "mask": [
+        33,
+        105,
+        390,
+        148
+      ]
+    },
+    {
+      "id": "accent",
+      "before": "Contact: Etienne Martin",
+      "after": "Contact: Étienne Martin",
+      "keep": "After-hours reception",
+      "sha256": "8f49c33dec27dd40cf8b87e96c35f33a79c6033e3534b5317590632dbfab3ac4",
+      "mask": [
+        33,
+        105,
+        390,
+        148
+      ]
+    },
+    {
+      "id": "mail-link",
+      "before": "service@example.invalid",
+      "after": "support@example.invalid",
+      "keep": "Service notice",
+      "mail": true,
+      "sha256": "3247a6ee5c1c0ce44f4bfccf323252fe048113102d3433a96c11065bf36f945e",
+      "mask": [
+        33,
+        105,
+        390,
+        148
+      ]
+    },
+    {
+      "id": "tagged-paragraph",
+      "before": "Confirm receipt by Tuesday.",
+      "after": "Confirm receipt by Wednesday.",
+      "keep": "Store a copy for your records.",
+      "tagged": true,
+      "sha256": "dbd5ad86808829ae5a9a0ea1e2461545519c1dd1fd51991729a3181cde7da26b",
+      "mask": [
+        33,
+        105,
+        390,
+        148
+      ]
+    },
+    {
+      "id": "shared-image",
+      "before": "",
+      "after": "",
+      "keep": "Two copies of the same image",
+      "image": true,
+      "second": true,
+      "sha256": "9c11e45bd632b3a9650b0100c900bf4f66cf2340e969788dde813d0ea9695174",
+      "mask": [
+        38,
+        76,
+        182,
+        175
+      ]
+    },
+    {
+      "id": "longer-line",
+      "before": "Delivery closes at four.",
+      "after": "Delivery closes at four. Please arrange late access through reception.",
+      "keep": "Keep the right column intact.",
+      "columns": true,
+      "sha256": "079d74c4ba1f7033d09f9993be7a5e9be39f394760dc4c4b64d42148dd0c71de",
+      "mask": [
+        30,
+        103,
+        299,
+        203
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "tool": "pare",
+      "viewport": "desktop",
+      "case": "paragraph",
+      "sha256": "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a",
+      "errors": [],
+      "openMs": 54,
+      "pageVisibility": {
+        "top": 208,
+        "pageHeight": 825,
+        "visiblePagePercent": 96,
+        "viewportHeight": 1000
+      },
+      "layout": {
+        "viewport": 1440,
+        "document": 1440,
+        "visibleToolbarButtons": [
+          "Back to tools",
+          "Plans",
+          "Lockdown",
+          "Offline mode",
+          "Open a PDF",
+          "Undo (Ctrl+Z)",
+          "Redo (Ctrl+Shift+Z)",
+          "Edit text",
+          "Edit images",
+          "Add text",
+          "Find and replace",
+          "Fonts",
+          "Settings",
+          "Zoom out",
+          "Zoom in",
+          "Fit page",
+          "Fit width",
+          "Previous page",
+          "Next page",
+          "Review original and edited page",
+          "Download PDF"
+        ]
+      },
+      "selections": 1,
+      "exportMs": 131,
+      "status": "exported",
+      "saved": {
+        "replacementPresent": true,
+        "oldTextRemoved": true,
+        "extractedOrderPreserved": false,
+        "adjacentTextPreserved": true,
+        "secondPageTextPreserved": true,
+        "pageGeometryPreserved": true,
+        "fieldsPreserved": true,
+        "linksCorrect": true,
+        "linksAfter": [
+          [],
+          []
+        ],
+        "pages": [
+          {
+            "outsideChangedPixels": 0,
+            "outsidePixels": 354249,
+            "insideChangedPixels": 81
+          },
+          {
+            "outsideChangedPixels": 0,
+            "outsidePixels": 369600,
+            "insideChangedPixels": 0
+          }
+        ],
+        "outputBytes": 1191,
+        "outputSha256": "bd68022b82fb7f05f451e98a722e89bd21becfb33c1c00bc7a9dbfec0304440e",
+        "firstPageText": "Payment terms remain unchanged. Supplier shall deliver all goods."
+      }
+    },
+    {
+      "tool": "bento",
+      "viewport": "desktop",
+      "case": "paragraph",
+      "sha256": "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a",
+      "errors": [],
+      "openMs": 323,
+      "pageVisibility": {
+        "top": 73,
+        "pageHeight": 1311,
+        "visiblePagePercent": 71,
+        "viewportHeight": 1000
+      },
+      "layout": {
+        "viewport": 1440,
+        "document": 1440,
+        "visibleToolbarButtons": [
+          "Products",
+          "Back to upload",
+          "Export (⌘S)",
+          "Edit existing content",
+          "Add a text box",
+          "Find & replace",
+          "Add an image",
+          "Show or hide the format panel",
+          "List fonts installed on this device (Chromium)",
+          "Align left",
+          "Align center",
+          "Align right",
+          "Justify",
+          "Bold",
+          "Italic",
+          "Underline",
+          "Strikethrough",
+          "Superscript",
+          "Subscript",
+          "Toggle bulleted item",
+          "Toggle numbered item",
+          "Decrease list indent (⇧Tab)",
+          "Increase list indent (Tab)",
+          "Zoom presets",
+          "Zoom out",
+          "Zoom in",
+          "Fit page",
+          "Previous page",
+          "Next page",
+          "Document properties",
+          "Hide bar"
+        ]
+      },
+      "selections": 1,
+      "exportMs": 55,
+      "status": "exported",
+      "saved": {
+        "replacementPresent": true,
+        "oldTextRemoved": true,
+        "extractedOrderPreserved": true,
+        "adjacentTextPreserved": true,
+        "secondPageTextPreserved": true,
+        "pageGeometryPreserved": true,
+        "fieldsPreserved": true,
+        "linksCorrect": true,
+        "linksAfter": [
+          [],
+          []
+        ],
+        "pages": [
+          {
+            "outsideChangedPixels": 0,
+            "outsidePixels": 354249,
+            "insideChangedPixels": 81
+          },
+          {
+            "outsideChangedPixels": 0,
+            "outsidePixels": 369600,
+            "insideChangedPixels": 0
+          }
+        ],
+        "outputBytes": 1819,
+        "outputSha256": "5c90e3a0bd52b27ac79865705f78b0142b88a7223723841fb0ad071a05110da7",
+        "firstPageText": "Supplier shall deliver all goods. Payment terms remain unchanged."
+      }
+    },
+    {
+      "tool": "pare",
+      "viewport": "desktop",
+      "case": "numeric-table",
+      "sha256": "5c411f8d895d5457b5f1bf2ec908dcfdc671fffc0d84ae7929282986df4be91c",
+      "errors": [],
+      "openMs": 54,
+      "selections": 1,
+      "exportMs": 106,
+      "status": "exported",
+      "saved": {
+        "replacementPresent": true,
+        "oldTextRemoved": true,
+        "extractedOrderPreserved": false,
+        "adjacentTextPreserved": true,
+        "secondPageTextPreserved": true,
+        "pageGeometryPreserved": true,
+        "fieldsPreserved": true,
+        "linksCorrect": true,
+        "linksAfter": [
+          []
+        ],
+        "pages": [
+          {
+            "outsideChangedPixels": 0,
+            "outsidePixels": 365386,
+            "insideChangedPixels": 163
+          }
+        ],
+        "outputBytes": 995,
+        "outputSha256": "e0f01d484cf747fc86008328655fe04c1eeba624847aa30f2e9c6b231f15719b",
+        "firstPageText": "Printer service 136.50"
+      }
+    },
+    {
+      "tool": "bento",
+      "viewport": "desktop",
+      "case": "numeric-table",
+      "sha256": "5c411f8d895d5457b5f1bf2ec908dcfdc671fffc0d84ae7929282986df4be91c",
+      "errors": [],
+      "openMs": 300,
+      "selections": 2,
+      "exportMs": 52,
+      "status": "exported",
+      "saved": {
+        "replacementPresent": true,
+        "oldTextRemoved": true,
+        "extractedOrderPreserved": false,
+        "adjacentTextPreserved": true,
+        "secondPageTextPreserved": true,
+        "pageGeometryPreserved": true,
+        "fieldsPreserved": true,
+        "linksCorrect": true,
+        "linksAfter": [
+          []
+        ],
+        "pages": [
+          {
+            "outsideChangedPixels": 0,
+            "outsidePixels": 365386,
+            "insideChangedPixels": 234
+          }
+        ],
+        "outputBytes": 5290,
+        "outputSha256": "c1fad2e6e3c5b69b0f8e2b7f6c83dd8e76388ac06a3050b793350dd298611591",
+        "firstPageText": "Printer service 136.50"
+      }
+    },
+    {
+      "tool": "pare",
+      "viewport": "desktop",
+      "case": "rotated",
+      "sha256": "f9d9565385baeafa5da40b2854de7b8dfb05166982e8ec6cd65e8d6dcc797241",
+      "errors": [],
+      "openMs": 74,
+      "selections": 1,
+      "exportMs": 137,
+      "status": "exported",
+      "saved": {
+        "replacementPresent": true,
+        "oldTextRemoved": true,
+        "extractedOrderPreserved": false,
+        "adjacentTextPreserved": true,
+        "secondPageTextPreserved": true,
+        "pageGeometryPreserved": true,
+        "fieldsPreserved": true,
+        "linksCorrect": true,
+        "linksAfter": [
+          []
+        ],
+        "pages": [
+          {
+            "outsideChangedPixels": 0,
+            "outsidePixels": 353485,
+            "insideChangedPixels": 53
+          }
+        ],
+        "outputBytes": 938,
+        "outputSha256": "44237945a564184ac5d448073071665fc501d069f7778e7fb7c415d0abbd0889",
+        "firstPageText": "Inventory summary Stock register version 3"
+      }
+    },
+    {
+      "tool": "bento",
+      "viewport": "desktop",
+      "case": "rotated",
+      "sha256": "f9d9565385baeafa5da40b2854de7b8dfb05166982e8ec6cd65e8d6dcc797241",
+      "errors": [],
+      "openMs": 303,
+      "selections": 1,
+      "exportMs": 51,
+      "status": "exported",
+      "saved": {
+        "replacementPresent": true,
+        "oldTextRemoved": true,
+        "extractedOrderPreserved": false,
+        "adjacentTextPreserved": true,
+        "secondPageTextPreserved": true,
+        "pageGeometryPreserved": true,
+        "fieldsPreserved": true,
+        "linksCorrect": true,
+        "linksAfter": [
+          []
+        ],
+        "pages": [
+          {
+            "outsideChangedPixels": 0,
+            "outsidePixels": 353485,
+            "insideChangedPixels": 59
+          }
+        ],
+        "outputBytes": 10907,
+        "outputSha256": "a2210e46dfa88949f3c4fa0d27e023c446661c1b1996706e11b83bb953f9716b",
+        "firstPageText": "Inventory summary Stock register version 3"
+      }
+    },
+    {
+      "tool": "pare",
+      "viewport": "desktop",
+      "case": "widget-link",
+      "sha256": "bb16795fb9fee9c9717e4c0851b7f0f92cc942a6de2d4a49697faef8de6bf265",
+      "errors": [],
+      "openMs": 60,
+      "selections": 1,
+      "exportMs": 109,
+      "status": "exported",
+      "saved": {
+        "replacementPresent": true,
+        "oldTextRemoved": true,
+        "extractedOrderPreserved": false,
+        "adjacentTextPreserved": true,
+        "secondPageTextPreserved": true,
+        "pageGeometryPreserved": true,
+        "fieldsPreserved": true,
+        "linksCorrect": true,
+        "linksAfter": [
+          [
+            2
+          ],
+          []
+        ],
+        "pages": [
+          {
+            "outsideChangedPixels": 0,
+            "outsidePixels": 354249,
+            "insideChangedPixels": 433
+          },
+          {
+            "outsideChangedPixels": 0,
+            "outsidePixels": 369600,
+            "insideChangedPixels": 0
+          }
+        ],
+        "outputBytes": 2188,
+        "outputSha256": "dd2684e4bab450b5f8985167a4bec2622631a9bcd7987a7020178d9671d7d43c",
+        "firstPageText": "Read the instructions on page two Complete this form by Friday."
+      }
+    },
+    {
+      "tool": "bento",
+      "viewport": "desktop",
+      "case": "widget-link",
+      "sha256": "bb16795fb9fee9c9717e4c0851b7f0f92cc942a6de2d4a49697faef8de6bf265",
+      "errors": [],
+      "openMs": 304,
+      "selections": 1,
+      "exportMs": 47,
+      "status": "exported",
+      "saved": {
+        "replacementPresent": true,
+        "oldTextRemoved": true,
+        "extractedOrderPreserved": false,
+        "adjacentTextPreserved": true,
+        "secondPageTextPreserved": true,
+        "pageGeometryPreserved": true,
+        "fieldsPreserved": true,
+        "linksCorrect": true,
+        "linksAfter": [
+          [
+            2
+          ],
+          []
+        ],
+        "pages": [
+          {
+            "outsideChangedPixels": 472,
+            "outsidePixels": 354249,
+            "insideChangedPixels": 467
+          },
+          {
+            "outsideChangedPixels": 0,
+            "outsidePixels": 369600,
+            "insideChangedPixels": 0
+          }
+        ],
+        "outputBytes": 5707,
+        "outputSha256": "a9d6dbd857c70760d578012119321c1b7330e189a0f26fd20e285fb5d00a5711",
+        "firstPageText": "Read the instructions on page two Complete this form by Friday."
+      }
+    },
+    {
+      "tool": "pare",
+      "viewport": "desktop",
+      "case": "shaded",
+      "sha256": "262975b057cabf51617f54c5643000228bd51ea4d46fe192c9499593ba980c85",
+      "errors": [],
+      "openMs": 59,
+      "selections": 1,
+      "exportMs": 110,
+      "status": "exported",
+      "saved": {
+        "replacementPresent": true,
+        "oldTextRemoved": true,
+        "extractedOrderPreserved": false,
+        "adjacentTextPreserved": true,
+        "secondPageTextPreserved": true,
+        "pageGeometryPreserved": true,
+        "fieldsPreserved": true,
+        "linksCorrect": true,
+        "linksAfter": [
+          []
+        ],
+        "pages": [
+          {
+            "outsideChangedPixels": 0,
+            "outsidePixels": 354249,
+            "insideChangedPixels": 222
+          }
+        ],
+        "outputBytes": 1019,
+        "outputSha256": "0e94bbefc9d7f18a1658577a037f50d1ee75b8f4c187b84ba0aa3becaeef9370",
+        "firstPageText": "Keep this note on the gradient-free panel. Induction begins at nine."
+      }
+    },
+    {
+      "tool": "bento",
+      "viewport": "desktop",
+      "case": "shaded",
+      "sha256": "262975b057cabf51617f54c5643000228bd51ea4d46fe192c9499593ba980c85",
+      "errors": [],
+      "openMs": 289,
+      "selections": 1,
+      "exportMs": 55,
+      "status": "exported",
+      "saved": {
+        "replacementPresent": true,
+        "oldTextRemoved": true,
+        "extractedOrderPreserved": true,
+        "adjacentTextPreserved": true,
+        "secondPageTextPreserved": true,
+        "pageGeometryPreserved": true,
+        "fieldsPreserved": true,
+        "linksCorrect": true,
+        "linksAfter": [
+          []
+        ],
+        "pages": [
+          {
+            "outsideChangedPixels": 0,
+            "outsidePixels": 354249,
+            "insideChangedPixels": 222
+          }
+        ],
+        "outputBytes": 1434,
+        "outputSha256": "b3aa0470adb0d8619b3be8d4605b37f5e9f536a0d525b3854a5c21fffd64ade8",
+        "firstPageText": "Induction begins at nine. Keep this note on the gradient-free panel."
+      }
+    },
+    {
+      "tool": "pare",
+      "viewport": "desktop",
+      "case": "accent",
+      "sha256": "8f49c33dec27dd40cf8b87e96c35f33a79c6033e3534b5317590632dbfab3ac4",
+      "errors": [],
+      "openMs": 38,
+      "selections": 1,
+      "exportMs": 107,
+      "status": "exported",
+      "saved": {
+        "replacementPresent": true,
+        "oldTextRemoved": true,
+        "extractedOrderPreserved": false,
+        "adjacentTextPreserved": true,
+        "secondPageTextPreserved": true,
+        "pageGeometryPreserved": true,
+        "fieldsPreserved": true,
+        "linksCorrect": true,
+        "linksAfter": [
+          []
+        ],
+        "pages": [
+          {
+            "outsideChangedPixels": 0,
+            "outsidePixels": 354249,
+            "insideChangedPixels": 8
+          }
+        ],
+        "outputBytes": 956,
+        "outputSha256": "2d4714f0b8a2b9a4e93662e4b395a107b432246356e7a7c4b584261a30a936cd",
+        "firstPageText": "After-hours reception Contact: Étienne Martin"
+      }
+    },
+    {
+      "tool": "bento",
+      "viewport": "desktop",
+      "case": "accent",
+      "sha256": "8f49c33dec27dd40cf8b87e96c35f33a79c6033e3534b5317590632dbfab3ac4",
+      "errors": [],
+      "openMs": 299,
+      "selections": 1,
+      "exportMs": 37,
+      "status": "exported",
+      "saved": {
+        "replacementPresent": true,
+        "oldTextRemoved": true,
+        "extractedOrderPreserved": false,
+        "adjacentTextPreserved": true,
+        "secondPageTextPreserved": true,
+        "pageGeometryPreserved": true,
+        "fieldsPreserved": true,
+        "linksCorrect": true,
+        "linksAfter": [
+          []
+        ],
+        "pages": [
+          {
+            "outsideChangedPixels": 0,
+            "outsidePixels": 354249,
+            "insideChangedPixels": 157
+          }
+        ],
+        "outputBytes": 3597,
+        "outputSha256": "0a9ee1eeeb2154709729b683763583a9e1bf19f0b10d1b6f639848670926d1e7",
+        "firstPageText": "After-hours reception Contact: Étienne Martin"
+      }
+    },
+    {
+      "tool": "pare",
+      "viewport": "desktop",
+      "case": "mail-link",
+      "sha256": "3247a6ee5c1c0ce44f4bfccf323252fe048113102d3433a96c11065bf36f945e",
+      "errors": [],
+      "openMs": 119,
+      "selections": 1,
+      "exportMs": 218,
+      "status": "exported",
+      "saved": {
+        "replacementPresent": true,
+        "oldTextRemoved": true,
+        "extractedOrderPreserved": false,
+        "adjacentTextPreserved": true,
+        "secondPageTextPreserved": true,
+        "pageGeometryPreserved": true,
+        "fieldsPreserved": true,
+        "linksCorrect": true,
+        "linksAfter": [
+          [
+            "mailto:support@example.invalid"
+          ]
+        ],
+        "pages": [
+          {
+            "outsideChangedPixels": 0,
+            "outsidePixels": 354249,
+            "insideChangedPixels": 1375
+          }
+        ],
+        "outputBytes": 1041,
+        "outputSha256": "f776095b8629570f22d7c855937f54734afef1fc1821dd35c74d3ba5b2baa246",
+        "firstPageText": "Service notice support@example.invalid"
+      }
+    },
+    {
+      "tool": "bento",
+      "viewport": "desktop",
+      "case": "mail-link",
+      "sha256": "3247a6ee5c1c0ce44f4bfccf323252fe048113102d3433a96c11065bf36f945e",
+      "errors": [],
+      "openMs": 302,
+      "selections": 1,
+      "exportMs": 66,
+      "status": "exported",
+      "saved": {
+        "replacementPresent": true,
+        "oldTextRemoved": true,
+        "extractedOrderPreserved": false,
+        "adjacentTextPreserved": true,
+        "secondPageTextPreserved": true,
+        "pageGeometryPreserved": true,
+        "fieldsPreserved": true,
+        "linksCorrect": false,
+        "linksAfter": [
+          [
+            "mailto:service@example.invalid"
+          ]
+        ],
+        "pages": [
+          {
+            "outsideChangedPixels": 0,
+            "outsidePixels": 354249,
+            "insideChangedPixels": 1778
+          }
+        ],
+        "outputBytes": 4319,
+        "outputSha256": "6009c8fbf49fe64710f736840638ebcefd8a1fecb33e6a61ecd2be33a4c0693d",
+        "firstPageText": "Service notice support@example.invalid"
+      }
+    },
+    {
+      "tool": "pare",
+      "viewport": "desktop",
+      "case": "tagged-paragraph",
+      "sha256": "dbd5ad86808829ae5a9a0ea1e2461545519c1dd1fd51991729a3181cde7da26b",
+      "errors": [],
+      "openMs": 54,
+      "selections": 1,
+      "exportMs": 112,
+      "status": "exported",
+      "saved": {
+        "replacementPresent": true,
+        "oldTextRemoved": true,
+        "extractedOrderPreserved": false,
+        "adjacentTextPreserved": true,
+        "secondPageTextPreserved": true,
+        "pageGeometryPreserved": true,
+        "fieldsPreserved": true,
+        "linksCorrect": true,
+        "linksAfter": [
+          []
+        ],
+        "pages": [
+          {
+            "outsideChangedPixels": 0,
+            "outsidePixels": 354249,
+            "insideChangedPixels": 650
+          }
+        ],
+        "outputBytes": 1107,
+        "outputSha256": "702d2c7440bb74e53e85f1e32057f211f8493d4bd1b3690bbdf92b8ec45b0c1f",
+        "firstPageText": "Store a copy for your records. Confirm receipt by Wednesday.",
+        "structureTreeRetained": true,
+        "textWithinOriginalTagMcid": "",
+        "replacementHasOriginalTag": false,
+        "originalTagMarkedContentSections": 1
+      }
+    },
+    {
+      "tool": "bento",
+      "viewport": "desktop",
+      "case": "tagged-paragraph",
+      "sha256": "dbd5ad86808829ae5a9a0ea1e2461545519c1dd1fd51991729a3181cde7da26b",
+      "errors": [],
+      "openMs": 300,
+      "selections": 1,
+      "exportMs": 45,
+      "status": "exported",
+      "saved": {
+        "replacementPresent": true,
+        "oldTextRemoved": true,
+        "extractedOrderPreserved": false,
+        "adjacentTextPreserved": true,
+        "secondPageTextPreserved": true,
+        "pageGeometryPreserved": true,
+        "fieldsPreserved": true,
+        "linksCorrect": true,
+        "linksAfter": [
+          []
+        ],
+        "pages": [
+          {
+            "outsideChangedPixels": 0,
+            "outsidePixels": 354249,
+            "insideChangedPixels": 645
+          }
+        ],
+        "outputBytes": 4461,
+        "outputSha256": "4f90e5da93222b54074c091a02181bece0a45e702fabf0875ec2d1ef3b0a4138",
+        "firstPageText": "Store a copy for your records. Confirm receipt by Wednesday.",
+        "structureTreeRetained": true,
+        "textWithinOriginalTagMcid": "Confirm receipt by Wednesday.",
+        "replacementHasOriginalTag": true,
+        "originalTagMarkedContentSections": 3
+      }
+    },
+    {
+      "tool": "pare",
+      "viewport": "desktop",
+      "case": "shared-image",
+      "sha256": "9c11e45bd632b3a9650b0100c900bf4f66cf2340e969788dde813d0ea9695174",
+      "errors": [],
+      "openMs": 61,
+      "selections": 1,
+      "exportMs": 127,
+      "status": "exported",
+      "saved": {
+        "adjacentTextPreserved": true,
+        "secondPageTextPreserved": true,
+        "pageGeometryPreserved": true,
+        "fieldsPreserved": true,
+        "linksCorrect": true,
+        "linksAfter": [
+          [],
+          []
+        ],
+        "pages": [
+          {
+            "outsideChangedPixels": 0,
+            "outsidePixels": 355344,
+            "insideChangedPixels": 9446
+          },
+          {
+            "outsideChangedPixels": 0,
+            "outsidePixels": 369600,
+            "insideChangedPixels": 0
+          }
+        ],
+        "outputBytes": 1779,
+        "outputSha256": "258e6253dacfca356811a86e109733d88e18ae5c1db5fd68f7bd15d6a4966faf",
+        "firstPageText": "Two copies of the same image",
+        "targetImageReplaced": true,
+        "otherCopyOnSamePagePreserved": true,
+        "otherCopyOnSecondPagePreserved": true
+      }
+    },
+    {
+      "tool": "bento",
+      "viewport": "desktop",
+      "case": "shared-image",
+      "sha256": "9c11e45bd632b3a9650b0100c900bf4f66cf2340e969788dde813d0ea9695174",
+      "errors": [],
+      "openMs": 296,
+      "selections": 1,
+      "exportMs": 48,
+      "status": "exported",
+      "saved": {
+        "adjacentTextPreserved": true,
+        "secondPageTextPreserved": true,
+        "pageGeometryPreserved": true,
+        "fieldsPreserved": true,
+        "linksCorrect": true,
+        "linksAfter": [
+          [],
+          []
+        ],
+        "pages": [
+          {
+            "outsideChangedPixels": 9446,
+            "outsidePixels": 355344,
+            "insideChangedPixels": 9446
+          },
+          {
+            "outsideChangedPixels": 0,
+            "outsidePixels": 369600,
+            "insideChangedPixels": 0
+          }
+        ],
+        "outputBytes": 2677,
+        "outputSha256": "26e93fbe344bfe825d10b08d16164dda499c55abecf399c5ba39b33a27a4aab3",
+        "firstPageText": "Two copies of the same image",
+        "targetImageReplaced": true,
+        "otherCopyOnSamePagePreserved": false,
+        "otherCopyOnSecondPagePreserved": true
+      }
+    },
+    {
+      "tool": "pare",
+      "viewport": "desktop",
+      "case": "longer-line",
+      "sha256": "079d74c4ba1f7033d09f9993be7a5e9be39f394760dc4c4b64d42148dd0c71de",
+      "errors": [],
+      "openMs": 57,
+      "selections": 1,
+      "exportMs": 118,
+      "status": "exported",
+      "saved": {
+        "replacementPresent": true,
+        "oldTextRemoved": true,
+        "extractedOrderPreserved": false,
+        "adjacentTextPreserved": true,
+        "secondPageTextPreserved": true,
+        "pageGeometryPreserved": true,
+        "fieldsPreserved": true,
+        "linksCorrect": true,
+        "linksAfter": [
+          []
+        ],
+        "pages": [
+          {
+            "outsideChangedPixels": 0,
+            "outsidePixels": 342700,
+            "insideChangedPixels": 1914
+          }
+        ],
+        "outputBytes": 1066,
+        "outputSha256": "ba5e240be28f44592b480c933b9bdde86c5a8edb308770ea3b86e6b50aa92a3f",
+        "firstPageText": "Keep the right column intact. Delivery closes at four. Please arrange late access through reception."
+      }
+    },
+    {
+      "tool": "bento",
+      "viewport": "desktop",
+      "case": "longer-line",
+      "sha256": "079d74c4ba1f7033d09f9993be7a5e9be39f394760dc4c4b64d42148dd0c71de",
+      "errors": [],
+      "openMs": 306,
+      "selections": 1,
+      "exportMs": 43,
+      "status": "exported",
+      "saved": {
+        "replacementPresent": true,
+        "oldTextRemoved": true,
+        "extractedOrderPreserved": false,
+        "adjacentTextPreserved": true,
+        "secondPageTextPreserved": true,
+        "pageGeometryPreserved": true,
+        "fieldsPreserved": true,
+        "linksCorrect": true,
+        "linksAfter": [
+          []
+        ],
+        "pages": [
+          {
+            "outsideChangedPixels": 1067,
+            "outsidePixels": 342700,
+            "insideChangedPixels": 649
+          }
+        ],
+        "outputBytes": 3932,
+        "outputSha256": "289a8aa93335b157010db9673617454e040dc7a9ef62bed0971f1a923510cc2f",
+        "firstPageText": "Keep the right column intact.Delivery closes at four. Please arrange late access through reception."
+      }
+    },
+    {
+      "tool": "pare",
+      "viewport": "phone",
+      "case": "paragraph",
+      "sha256": "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a",
+      "errors": [],
+      "openAttempts": 1,
+      "openMs": 57,
+      "pageVisibility": {
+        "top": 894,
+        "pageHeight": 825,
+        "visiblePagePercent": 0,
+        "viewportHeight": 844
+      },
+      "layout": {
+        "viewport": 390,
+        "document": 390,
+        "visibleToolbarButtons": [
+          "Menu",
+          "Open a PDF",
+          "Undo (Ctrl+Z)",
+          "Redo (Ctrl+Shift+Z)",
+          "Edit text",
+          "Edit images",
+          "Add text",
+          "Find and replace",
+          "Fonts",
+          "Settings",
+          "Zoom out",
+          "Zoom in",
+          "Fit page",
+          "Fit width",
+          "Previous page",
+          "Next page",
+          "Review original and edited page",
+          "Download PDF"
+        ]
+      },
+      "selections": 1,
+      "exportMs": 150,
+      "status": "exported",
+      "saved": {
+        "replacementPresent": true,
+        "oldTextRemoved": true,
+        "extractedOrderPreserved": false,
+        "adjacentTextPreserved": true,
+        "secondPageTextPreserved": true,
+        "pageGeometryPreserved": true,
+        "fieldsPreserved": true,
+        "linksCorrect": true,
+        "linksAfter": [
+          [],
+          []
+        ],
+        "pages": [
+          {
+            "outsideChangedPixels": 0,
+            "outsidePixels": 354249,
+            "insideChangedPixels": 81
+          },
+          {
+            "outsideChangedPixels": 0,
+            "outsidePixels": 369600,
+            "insideChangedPixels": 0
+          }
+        ],
+        "outputBytes": 1191,
+        "outputSha256": "bd68022b82fb7f05f451e98a722e89bd21becfb33c1c00bc7a9dbfec0304440e",
+        "firstPageText": "Payment terms remain unchanged. Supplier shall deliver all goods."
+      }
+    },
+    {
+      "tool": "bento",
+      "viewport": "phone",
+      "case": "paragraph",
+      "sha256": "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a",
+      "errors": [],
+      "openAttempts": 1,
+      "openMs": 288,
+      "pageVisibility": {
+        "top": 201,
+        "pageHeight": 436,
+        "visiblePagePercent": 100,
+        "viewportHeight": 844
+      },
+      "layout": {
+        "viewport": 390,
+        "document": 390,
+        "visibleToolbarButtons": [
+          "Open main menu",
+          "Back to upload",
+          "Go to page",
+          "Export (⌘S)",
+          "Undo (⌘Z)",
+          "Redo (⇧⌘Z)",
+          "Close panel",
+          "Edit tool",
+          "Add a text box",
+          "Add an image",
+          "Find & replace"
+        ]
+      },
+      "selections": 1,
+      "exportMs": 48,
+      "status": "exported",
+      "saved": {
+        "replacementPresent": true,
+        "oldTextRemoved": true,
+        "extractedOrderPreserved": true,
+        "adjacentTextPreserved": true,
+        "secondPageTextPreserved": true,
+        "pageGeometryPreserved": true,
+        "fieldsPreserved": true,
+        "linksCorrect": true,
+        "linksAfter": [
+          [],
+          []
+        ],
+        "pages": [
+          {
+            "outsideChangedPixels": 0,
+            "outsidePixels": 354249,
+            "insideChangedPixels": 81
+          },
+          {
+            "outsideChangedPixels": 0,
+            "outsidePixels": 369600,
+            "insideChangedPixels": 0
+          }
+        ],
+        "outputBytes": 1819,
+        "outputSha256": "5c90e3a0bd52b27ac79865705f78b0142b88a7223723841fb0ad071a05110da7",
+        "firstPageText": "Supplier shall deliver all goods. Payment terms remain unchanged."
+      }
+    },
+    {
+      "tool": "pare",
+      "viewport": "phone",
+      "case": "numeric-table",
+      "sha256": "5c411f8d895d5457b5f1bf2ec908dcfdc671fffc0d84ae7929282986df4be91c",
+      "errors": [],
+      "openAttempts": 1,
+      "openMs": 71,
+      "selections": 1,
+      "exportMs": 223,
+      "status": "exported",
+      "saved": {
+        "replacementPresent": true,
+        "oldTextRemoved": true,
+        "extractedOrderPreserved": false,
+        "adjacentTextPreserved": true,
+        "secondPageTextPreserved": true,
+        "pageGeometryPreserved": true,
+        "fieldsPreserved": true,
+        "linksCorrect": true,
+        "linksAfter": [
+          []
+        ],
+        "pages": [
+          {
+            "outsideChangedPixels": 0,
+            "outsidePixels": 365386,
+            "insideChangedPixels": 163
+          }
+        ],
+        "outputBytes": 995,
+        "outputSha256": "e0f01d484cf747fc86008328655fe04c1eeba624847aa30f2e9c6b231f15719b",
+        "firstPageText": "Printer service 136.50"
+      }
+    },
+    {
+      "tool": "bento",
+      "viewport": "phone",
+      "case": "numeric-table",
+      "sha256": "5c411f8d895d5457b5f1bf2ec908dcfdc671fffc0d84ae7929282986df4be91c",
+      "errors": [],
+      "openAttempts": 2,
+      "openMs": 8317,
+      "selections": 2,
+      "exportMs": 48,
+      "status": "exported",
+      "saved": {
+        "replacementPresent": true,
+        "oldTextRemoved": true,
+        "extractedOrderPreserved": false,
+        "adjacentTextPreserved": true,
+        "secondPageTextPreserved": true,
+        "pageGeometryPreserved": true,
+        "fieldsPreserved": true,
+        "linksCorrect": true,
+        "linksAfter": [
+          []
+        ],
+        "pages": [
+          {
+            "outsideChangedPixels": 0,
+            "outsidePixels": 365386,
+            "insideChangedPixels": 234
+          }
+        ],
+        "outputBytes": 5290,
+        "outputSha256": "c1fad2e6e3c5b69b0f8e2b7f6c83dd8e76388ac06a3050b793350dd298611591",
+        "firstPageText": "Printer service 136.50"
+      }
+    }
+  ]
+}

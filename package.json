@@ -1,0 +1,6 @@
+{
+  "name": "bentotesting",
+  "private": true,
+  "scripts": {"fixtures":"node fixtures.cjs","compare":"node compare.cjs"},
+  "dependencies": {"pdf-lib":"1.17.1","playwright":"1.62.1"}
+}
