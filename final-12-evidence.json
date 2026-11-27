@@ -1,0 +1,2586 @@
+{
+  "bentoRevision": "f1d685bcf607c904f0c6fb385e8048974a2bc8b0",
+  "pareReplayIndexSha256": "83a1448ab26f8aba0dd820ccf9f370083e1bfd08f161544804d7a3d3f7e3fee9",
+  "validationControls": {
+    "valid-signed.pdf": {
+      "sha256": "d27274aa408f6fb833fc062144c74fe241059052dd244d23ed06298570eea2ca",
+      "signatures": [
+        {
+          "cmsIntegrity": true,
+          "coversFile": true,
+          "byteRange": [
+            0,
+            1520,
+            34290,
+            1828
+          ]
+        }
+      ]
+    },
+    "modified-signed.pdf": {
+      "sha256": "58b03503c90ebdafe973b1336633823f3b907c8e1253565deb03b56dc0faa26d",
+      "signatures": [
+        {
+          "cmsIntegrity": false,
+          "coversFile": true,
+          "byteRange": [
+            0,
+            1520,
+            34290,
+            1828
+          ]
+        }
+      ]
+    }
+  },
+  "redactionControl": {
+    "removedFromText": false,
+    "removedFromInfo": false,
+    "absentFromRawBytes": false,
+    "controlTextKept": true
+  },
+  "checks": {
+    "bento-annotation.pdf": {
+      "sha256": "0d804d61359ca8d949b0384575c173cddc747c31fef00edd9088c36e7d4bbe28",
+      "pages": 1,
+      "mediaBox": [
+        0.0,
+        0.0,
+        500.0,
+        600.0
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        500.0,
+        600.0
+      ],
+      "text": "SIGNATURECOVERED2468\nKeep this control line.\n",
+      "annotations": [
+        "/Ink"
+      ],
+      "fields": {},
+      "images": 0
+    },
+    "bento-crop.pdf": {
+      "sha256": "d0550ca58c931b2a28de655459c379c2bda7c8dbb65a8cba288f1f8387908f42",
+      "pages": 1,
+      "mediaBox": [
+        0.0,
+        0.0,
+        500.0,
+        600.0
+      ],
+      "cropBox": [
+        28.400000000000002,
+        28.399999999999977,
+        471.59999999999997,
+        571.6
+      ],
+      "text": "SIGNATURECOVERED2468\nKeep this control line.\n",
+      "annotations": [],
+      "fields": {},
+      "images": 0
+    },
+    "bento-form.pdf": {
+      "sha256": "9af1b349b6d4a9102efd83bef50aabfa8024c8e255baea695c40af4bb60e6c16",
+      "pages": 1,
+      "mediaBox": [
+        0.0,
+        0.0,
+        500.0,
+        600.0
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        500.0,
+        600.0
+      ],
+      "text": "SIGNATURECOVERED2468\nKeep this control line.\n",
+      "annotations": [
+        "/Widget"
+      ],
+      "fields": {
+        "QAField": "/Tx"
+      },
+      "images": 0
+    },
+    "bento-redacted.pdf": {
+      "sha256": "7094d99526149df01aac951db691f1ee3a8a8021e3153444e259b3bcc1263529",
+      "pages": 1,
+      "mediaBox": [
+        0.0,
+        0.0,
+        500.0,
+        600.0
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        500.0,
+        600.0
+      ],
+      "text": "Keep this control line.\n",
+      "annotations": [],
+      "fields": {},
+      "images": 0,
+      "redaction": {
+        "removedFromText": true,
+        "removedFromInfo": true,
+        "absentFromRawBytes": true,
+        "controlTextKept": true
+      }
+    },
+    "bento-signed.pdf": {
+      "sha256": "ec03b2c01e815d0c48bcabfacbc38dc10a6d3c8febb9d04e5308e20efe67fec1",
+      "pages": 1,
+      "mediaBox": [
+        0.0,
+        0.0,
+        500.0,
+        600.0
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        500.0,
+        600.0
+      ],
+      "text": "SIGNATURECOVERED2468\nKeep this control line.\n",
+      "annotations": [
+        "/Widget"
+      ],
+      "fields": {
+        "Signature1": "/Sig"
+      },
+      "images": 0,
+      "integrity": [
+        {
+          "cmsIntegrity": true,
+          "coversFile": true,
+          "byteRange": [
+            0,
+            851,
+            4175,
+            1065
+          ]
+        }
+      ]
+    },
+    "bento-viewer-copy.pdf": {
+      "sha256": "3ef8852c0bfcc60c09a6fcc1b076a8c41e8a4fd92c63d73f34fc65831d54b85a",
+      "pages": 1,
+      "mediaBox": [
+        0.0,
+        0.0,
+        500.0,
+        600.0
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        500.0,
+        600.0
+      ],
+      "text": "SIGNATURECOVERED2468\nKeep this control line.\n",
+      "annotations": [],
+      "fields": {},
+      "images": 0
+    },
+    "pare-annotation.pdf": {
+      "sha256": "2f394b468fb826313b79d4493476c12c9ac7b4ffa5310e7b3336a14bbe5c5773",
+      "pages": 1,
+      "mediaBox": [
+        0.0,
+        0.0,
+        500.0,
+        600.0
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        500.0,
+        600.0
+      ],
+      "text": "SIGNATURECOVERED2468\nKeep this control line.\n",
+      "annotations": [
+        "/Ink"
+      ],
+      "fields": {},
+      "images": 0
+    },
+    "pare-crop.pdf": {
+      "sha256": "cf443e2967b566e0427772a8872684e4016db9dc70c923ce8e696c6395209eb7",
+      "pages": 1,
+      "mediaBox": [
+        0.0,
+        0.0,
+        500.0,
+        600.0
+      ],
+      "cropBox": [
+        28.34645669291339,
+        28.34645669291339,
+        471.65354330708664,
+        571.6535433070866
+      ],
+      "text": "SIGNATURECOVERED2468\nKeep this control line.\n",
+      "annotations": [],
+      "fields": {},
+      "images": 0
+    },
+    "pare-form.pdf": {
+      "sha256": "843465e5081dd9ab7816d433801b6b93feafba82cd6d0eb47d5eeb5cf4473062",
+      "pages": 1,
+      "mediaBox": [
+        0.0,
+        0.0,
+        500.0,
+        600.0
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        500.0,
+        600.0
+      ],
+      "text": "SIGNATURECOVERED2468\nKeep this control line.\n",
+      "annotations": [
+        "/Widget"
+      ],
+      "fields": {
+        "QAField": "/Tx"
+      },
+      "images": 0
+    },
+    "pare-handwritten.pdf": {
+      "sha256": "2748a0a3d8d5947098dedf35eb0d382a0b6338dfff39bb8d83651d2b24c4f91a",
+      "pages": 1,
+      "mediaBox": [
+        0.0,
+        0.0,
+        500.0,
+        600.0
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        500.0,
+        600.0
+      ],
+      "text": "SIGNATURECOVERED2468\nKeep this control line.\n",
+      "annotations": [],
+      "fields": {},
+      "images": 0
+    },
+    "pare-redacted.pdf": {
+      "sha256": "b3bfa343a4f29bc40c9e01ab70627ab985cb9bf0399631842cba91f625e14cad",
+      "pages": 1,
+      "mediaBox": [
+        0.0,
+        0.0,
+        500.0,
+        600.0
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        500.0,
+        600.0
+      ],
+      "text": "Keep this control line.\n",
+      "annotations": [],
+      "fields": {},
+      "images": 0,
+      "redaction": {
+        "removedFromText": true,
+        "removedFromInfo": true,
+        "absentFromRawBytes": true,
+        "controlTextKept": true
+      }
+    },
+    "pare-signed.pdf": {
+      "sha256": "d27274aa408f6fb833fc062144c74fe241059052dd244d23ed06298570eea2ca",
+      "pages": 1,
+      "mediaBox": [
+        0.0,
+        0.0,
+        500.0,
+        600.0
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        500.0,
+        600.0
+      ],
+      "text": "SIGNATURECOVERED2468\nKeep this control line.\n",
+      "annotations": [
+        "/Widget"
+      ],
+      "fields": {
+        "Signature1": "/Sig"
+      },
+      "images": 0,
+      "integrity": [
+        {
+          "cmsIntegrity": true,
+          "coversFile": true,
+          "byteRange": [
+            0,
+            1520,
+            34290,
+            1828
+          ]
+        }
+      ]
+    },
+    "pare-stamp.pdf": {
+      "sha256": "c23cfcfdb218eead326c2a118759f419cc6e454deab3d8723e7739927e7a83eb",
+      "pages": 1,
+      "mediaBox": [
+        0.0,
+        0.0,
+        500.0,
+        600.0
+      ],
+      "cropBox": [
+        0.0,
+        0.0,
+        500.0,
+        600.0
+      ],
+      "text": "SIGNATURECOVERED2468\nKeep this control line.\n",
+      "annotations": [],
+      "fields": {},
+      "images": 1
+    },
+    "bento-page-svg.zip": {
+      "sha256": "7176330fa3d3e6bc7418e155a348556d7ab4a72d20a5aa46e96e1cf38e0f8462",
+      "viewBox": "0 0 500 600",
+      "pathElements": 31,
+      "useElements": 43,
+      "textElements": 0
+    }
+  },
+  "browserReceipts": {
+    "annotation-form-retest": {
+      "annotate": {
+        "pare": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [
+            "Executing inline script violates the following Content Security Policy directive 'script-src 'self' 'wasm-unsafe-eval''. Either the 'unsafe-inline' keyword, a hash ('sha256-qz1n0nNU47NWvkvutYt/Qj9XfJL4cf8bwTaPUwrGAwo='), or a nonce ('nonce-...') is required to enable inline execution. The action has"
+          ],
+          "sha256": "2f394b468fb826313b79d4493476c12c9ac7b4ffa5310e7b3336a14bbe5c5773",
+          "file": "pare-annotation.pdf"
+        },
+        "bento": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [
+            "Failed to load resource: net::ERR_FAILED"
+          ],
+          "sha256": "0d804d61359ca8d949b0384575c173cddc747c31fef00edd9088c36e7d4bbe28",
+          "file": "bento-annotation.pdf"
+        }
+      },
+      "form": {
+        "pare": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [
+            "Executing inline script violates the following Content Security Policy directive 'script-src 'self' 'wasm-unsafe-eval''. Either the 'unsafe-inline' keyword, a hash ('sha256-qz1n0nNU47NWvkvutYt/Qj9XfJL4cf8bwTaPUwrGAwo='), or a nonce ('nonce-...') is required to enable inline execution. The action has"
+          ],
+          "sha256": "843465e5081dd9ab7816d433801b6b93feafba82cd6d0eb47d5eeb5cf4473062",
+          "file": "pare-form.pdf"
+        },
+        "bento": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [
+            "Failed to load resource: net::ERR_FAILED"
+          ],
+          "sha256": "9af1b349b6d4a9102efd83bef50aabfa8024c8e255baea695c40af4bb60e6c16",
+          "file": "bento-form.pdf"
+        }
+      }
+    },
+    "export-retries": {
+      "form": {
+        "pare": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "error": "locator.click: Timeout 12000ms exceeded.\nCall log:\n  - waiting for locator('#freview')\n    - locator resolved to <div hidden=\"\" id=\"freview\">\u2026</div>\n  - attempting click action",
+          "feedback": []
+        },
+        "bento": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "error": "locator.fill: Timeout 13000ms exceeded.\nCall log:\n  - waiting for locator('#propName')\n",
+          "feedback": []
+        }
+      },
+      "handwritten": {
+        "pare": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "sha256": "2748a0a3d8d5947098dedf35eb0d382a0b6338dfff39bb8d83651d2b24c4f91a",
+          "file": "pare-handwritten.pdf"
+        },
+        "bento": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "error": "locator.click: Timeout 13000ms exceeded.\nCall log:\n  - waiting for locator('#canvas-container-sign iframe').contentFrame().locator('#addSignatureAddButton')\n    - locator resolved to <button tabindex=\"0\" type=\"button\" class=\"primaryButton\" id=\"addSignatureAddButton\">\u2026</button>\n  - attempting click action",
+          "feedback": []
+        }
+      },
+      "svg": {
+        "pare": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "error": "page.waitForFunction: Timeout 13000ms exceeded.",
+          "feedback": []
+        },
+        "bento": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "sha256": "7176330fa3d3e6bc7418e155a348556d7ab4a72d20a5aa46e96e1cf38e0f8462",
+          "file": "bento-page-svg.zip"
+        }
+      }
+    },
+    "last-retest": {
+      "form": {
+        "pare": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "sha256": "843465e5081dd9ab7816d433801b6b93feafba82cd6d0eb47d5eeb5cf4473062",
+          "file": "pare-form.pdf"
+        },
+        "bento": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "error": "locator.fill: Timeout 13000ms exceeded.\nCall log:\n  - waiting for locator('#propName')\n",
+          "feedback": []
+        }
+      },
+      "read": {
+        "pare": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "error": "locator.waitFor: Timeout 13000ms exceeded.\nCall log:\n  - waiting for locator('#rdsearch') to be visible\n    30 \u00d7 locator resolved to hidden <div hidden=\"\" id=\"rdsearch\" class=\"rdpanel\">\u2026</div>\n",
+          "feedback": []
+        },
+        "bento": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "viewerReady": true,
+          "sha256": "3ef8852c0bfcc60c09a6fcc1b076a8c41e8a4fd92c63d73f34fc65831d54b85a",
+          "file": "bento-viewer-copy.pdf"
+        }
+      },
+      "metadata": {
+        "pare": {
+          "inputs": [
+            "f7a51a72e8bf3a748a0af52c0f76d46797444c35a8d88902dac1c980c9edec37"
+          ],
+          "errors": [],
+          "title": "Benchmark REDACTCANARY8342",
+          "report": "redaction.pdf\nChange file\nDocument properties\n\n1 page \u00b7 1 KB \u00b7 Creator: anonymous \u00b7 Producer: ReportLab PDF Library - (opensource)\n\nTitle\nAuthor\nSubject\nKeywords, separated by commas\n\nSaving updates the standard properties and removes the old XMP metadata to avoid conflicting values. It is not a full privacy cleanup; use Protect for that.\n\nEmbedded attachments\nOutput filename\nDownload PDF\nMake the file smaller (high quality)\nExport text\nOriginal PDF\n\u2039\nof 0\n\u203a\n\nOpening preview\u2026"
+        },
+        "bento": {
+          "inputs": [
+            "f7a51a72e8bf3a748a0af52c0f76d46797444c35a8d88902dac1c980c9edec37"
+          ],
+          "errors": [],
+          "file": "bento-properties.json",
+          "sha256": "e14b447a671ba7028d73acaca670e802feb764ef2300c7e06c63bfcd65d95faf",
+          "metadata": {
+            "PDFFormatVersion": "1.3",
+            "Language": "- Not Set -",
+            "EncryptFilterName": "- Not Set -",
+            "IsLinearized": "false",
+            "IsAcroFormPresent": "false",
+            "IsXFAPresent": "false",
+            "IsCollectionPresent": "false",
+            "IsSignaturesPresent": "false",
+            "Author": "anonymous",
+            "CreationDate": "01/01/2000, 10:00:00",
+            "Creator": "anonymous",
+            "Keywords": "",
+            "ModDate": "01/01/2000, 10:00:00",
+            "Producer": "ReportLab PDF Library - (opensource)",
+            "Subject": "unspecified",
+            "Title": "Benchmark REDACTCANARY8342",
+            "Trapped": "False"
+          }
+        }
+      },
+      "svg": {
+        "pare": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "heading": [
+            "Image to SVG Maker Pro+",
+            "Prepare confidential work"
+          ],
+          "accept": [
+            "image/png,image/jpeg,image/webp,image/gif,image/bmp,image/avif,.png,.jpg,.jpeg,.webp,.gif,.bmp,.avif"
+          ]
+        },
+        "bento": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "sha256": "7176330fa3d3e6bc7418e155a348556d7ab4a72d20a5aa46e96e1cf38e0f8462",
+          "file": "bento-page-svg.zip"
+        }
+      }
+    },
+    "last-tools": {
+      "redact": {
+        "pare": {
+          "inputs": [
+            "f7a51a72e8bf3a748a0af52c0f76d46797444c35a8d88902dac1c980c9edec37"
+          ],
+          "errors": [],
+          "sha256": "299a014e3c9549bb5c9b9ade41d236011aba4b575e7ce60c18343421e000ccb5",
+          "file": "pare-redacted.pdf"
+        },
+        "bento": {
+          "inputs": [
+            "f7a51a72e8bf3a748a0af52c0f76d46797444c35a8d88902dac1c980c9edec37"
+          ],
+          "errors": [],
+          "error": "locator.boundingBox: Timeout 13000ms exceeded.\nCall log:\n  - waiting for getByText('REDACTCANARY8342').last()\n",
+          "feedback": []
+        }
+      },
+      "annotate": {
+        "pare": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "sha256": "c18a9d160e87cad2b5328e5f85442698420f91ab062503458f76fd44f713b164",
+          "file": "pare-annotation.pdf"
+        },
+        "bento": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "buttons": [
+            [
+              "products-menu-button",
+              null,
+              "Products"
+            ],
+            [
+              "back-to-tools",
+              null,
+              "Back to Tools"
+            ],
+            [
+              "",
+              null,
+              ""
+            ],
+            [
+              "download-edited-pdf",
+              null,
+              "Download Edited PDF"
+            ],
+            [
+              "",
+              null,
+              "English"
+            ],
+            [
+              "",
+              "Close 0_signature.pdf",
+              ""
+            ],
+            [
+              "",
+              "Open File",
+              ""
+            ],
+            [
+              "",
+              "Document Menu",
+              ""
+            ],
+            [
+              "",
+              "Sidebar",
+              ""
+            ],
+            [
+              "",
+              "Page Settings",
+              ""
+            ],
+            [
+              "",
+              "Zoom Menu",
+              ""
+            ],
+            [
+              "",
+              "Zoom Out",
+              ""
+            ],
+            [
+              "",
+              "Zoom In",
+              ""
+            ],
+            [
+              "",
+              "Toggle Pan Mode",
+              ""
+            ],
+            [
+              "",
+              "Toggle Pointer Mode",
+              ""
+            ],
+            [
+              "",
+              "Organize Pages",
+              ""
+            ],
+            [
+              "",
+              null,
+              "View"
+            ],
+            [
+              "",
+              null,
+              "Annotate"
+            ],
+            [
+              "",
+              null,
+              "Shapes"
+            ],
+            [
+              "",
+              null,
+              "Redact"
+            ],
+            [
+              "",
+              null,
+              "Measure"
+            ],
+            [
+              "",
+              "Search",
+              ""
+            ],
+            [
+              "",
+              "Comment",
+              ""
+            ],
+            [
+              "",
+              "Highlight",
+              ""
+            ],
+            [
+              "",
+              "Strikethrough",
+              ""
+            ],
+            [
+              "",
+              "Underline",
+              ""
+            ],
+            [
+              "",
+              "Squiggly",
+              ""
+            ],
+            [
+              "",
+              "Ink",
+              ""
+            ],
+            [
+              "",
+              "Ink Highlighter",
+              ""
+            ],
+            [
+              "",
+              "Text",
+              ""
+            ],
+            [
+              "",
+              "Insert Text",
+              ""
+            ],
+            [
+              "",
+              "Replace Text",
+              ""
+            ],
+            [
+              "",
+              "Comment",
+              ""
+            ],
+            [
+              "",
+              "Callout",
+              ""
+            ],
+            [
+              "",
+              "Stamp",
+              ""
+            ],
+            [
+              "",
+              "Annotation Style",
+              ""
+            ],
+            [
+              "",
+              "Undo",
+              ""
+            ],
+            [
+              "",
+              "Redo",
+              ""
+            ]
+          ]
+        }
+      },
+      "form": {
+        "pare": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "error": "locator.click: Timeout 12000ms exceeded.\nCall log:\n  - waiting for locator('#freview')\n    - locator resolved to <div hidden=\"\" id=\"freview\">\u2026</div>\n  - attempting click action",
+          "feedback": []
+        },
+        "bento": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "buttons": [
+            [
+              "products-menu-button",
+              null,
+              null,
+              "Products"
+            ],
+            [
+              "back-to-tools-creator",
+              null,
+              null,
+              "Back to Tools"
+            ],
+            [
+              "prevPageBtn",
+              null,
+              null,
+              ""
+            ],
+            [
+              "nextPageBtn",
+              null,
+              null,
+              ""
+            ],
+            [
+              "gotoPageBtn",
+              null,
+              null,
+              "Go"
+            ],
+            [
+              "toggleGridBtn",
+              null,
+              null,
+              ""
+            ],
+            [
+              "resetBtn",
+              null,
+              null,
+              "Reset"
+            ],
+            [
+              "addPageBtn",
+              null,
+              null,
+              "Add Page"
+            ],
+            [
+              "downloadBtn",
+              null,
+              null,
+              "Download PDF Form"
+            ],
+            [
+              "",
+              null,
+              null,
+              "English"
+            ]
+          ]
+        }
+      },
+      "stamp": {
+        "pare": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "buttons": [
+            [
+              "navBack",
+              "Back to tools",
+              "Tools"
+            ],
+            [
+              "proOpen",
+              null,
+              "Plans"
+            ],
+            [
+              "",
+              null,
+              "Lockdown"
+            ],
+            [
+              "offlineMenu",
+              "Offline mode",
+              "Offline mode"
+            ],
+            [
+              "stdrop",
+              null,
+              "signature.pdf\n1 KB. Tap to choose a different file"
+            ]
+          ],
+          "heading": [
+            "Number & watermark",
+            "1 Choose a PDF"
+          ]
+        },
+        "bento": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "buttons": [
+            [
+              "products-menu-button",
+              null,
+              "Products"
+            ],
+            [
+              "back-to-tools",
+              null,
+              "Back to Tools"
+            ],
+            [
+              "save-stamped-btn",
+              null,
+              "Save Stamped PDF"
+            ],
+            [
+              "",
+              null,
+              "English"
+            ]
+          ],
+          "heading": [
+            "Add Stamps",
+            "How It Works",
+            "Related PDF Tools",
+            "Frequently Asked Questions"
+          ]
+        }
+      },
+      "workflow": {
+        "pare": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "buttons": [
+            [
+              "navBack",
+              "Back to tools",
+              "Tools"
+            ],
+            [
+              "proOpen",
+              null,
+              "Plans"
+            ],
+            [
+              "",
+              null,
+              "Lockdown"
+            ],
+            [
+              "offlineMenu",
+              "Offline mode",
+              "Offline mode"
+            ],
+            [
+              "wfKeep",
+              null,
+              "Keep workflows on this device\u2026"
+            ],
+            [
+              "",
+              null,
+              "Use"
+            ],
+            [
+              "",
+              null,
+              "Copy and change"
+            ],
+            [
+              "",
+              null,
+              "Use"
+            ],
+            [
+              "",
+              null,
+              "Copy and change"
+            ],
+            [
+              "",
+              null,
+              "Use"
+            ],
+            [
+              "",
+              null,
+              "Copy and change"
+            ],
+            [
+              "",
+              null,
+              "Use"
+            ],
+            [
+              "",
+              null,
+              "Copy and change"
+            ],
+            [
+              "wfnew",
+              null,
+              "+ New workflow"
+            ],
+            [
+              "wfimport",
+              null,
+              "Import workflow"
+            ]
+          ],
+          "heading": [
+            "Workflows",
+            "Choose a workflow"
+          ]
+        },
+        "bento": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "buttons": [
+            [
+              "",
+              null,
+              "Table of Contents"
+            ],
+            [
+              "",
+              null,
+              "OCR PDF"
+            ],
+            [
+              "",
+              null,
+              "Optimize & Repair"
+            ],
+            [
+              "",
+              null,
+              "Compress PDF"
+            ],
+            [
+              "",
+              null,
+              "Rasterize PDF"
+            ],
+            [
+              "",
+              null,
+              "Linearize PDF"
+            ],
+            [
+              "",
+              null,
+              "Deskew PDF"
+            ],
+            [
+              "",
+              null,
+              "PDF to PDF/A"
+            ],
+            [
+              "",
+              null,
+              "Font to Outline"
+            ],
+            [
+              "",
+              null,
+              "Repair PDF"
+            ],
+            [
+              "",
+              null,
+              "Secure PDF"
+            ],
+            [
+              "",
+              null,
+              "Protect PDF"
+            ],
+            [
+              "",
+              null,
+              "Unlock PDF"
+            ],
+            [
+              "",
+              null,
+              "Sanitize PDF"
+            ],
+            [
+              "",
+              null,
+              "Flatten PDF"
+            ],
+            [
+              "",
+              null,
+              "Digital Signature PDF"
+            ],
+            [
+              "",
+              null,
+              "Timestamp PDF"
+            ],
+            [
+              "",
+              null,
+              "Redact"
+            ],
+            [
+              "",
+              null,
+              "Output"
+            ],
+            [
+              "",
+              null,
+              "Download"
+            ],
+            [
+              "",
+              null,
+              "PDF to JPG"
+            ],
+            [
+              "",
+              null,
+              "PDF to Text"
+            ],
+            [
+              "",
+              null,
+              "PDF to Word"
+            ],
+            [
+              "",
+              null,
+              "PDF to Excel"
+            ],
+            [
+              "",
+              null,
+              "PDF to CSV"
+            ],
+            [
+              "",
+              null,
+              "PDF to SVG"
+            ],
+            [
+              "",
+              null,
+              "PDF to Markdown"
+            ],
+            [
+              "",
+              null,
+              "Extract Images"
+            ],
+            [
+              "run-btn",
+              null,
+              "Run"
+            ],
+            [
+              "clear-btn",
+              null,
+              "Clear"
+            ],
+            [
+              "save-btn",
+              null,
+              "Save"
+            ],
+            [
+              "faq-open-btn",
+              null,
+              "FAQ"
+            ],
+            [
+              "load-btn",
+              null,
+              "Load"
+            ],
+            [
+              "export-btn",
+              null,
+              "Export"
+            ],
+            [
+              "import-btn",
+              null,
+              "Import"
+            ]
+          ],
+          "heading": [
+            "\n      PDF Workflow Builder Free Online - Chain PDF Tools Into One Run\n    ",
+            "Nodes"
+          ]
+        }
+      },
+      "svg": {
+        "pare": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "error": "page.waitForFunction: Timeout 13000ms exceeded.",
+          "feedback": []
+        },
+        "bento": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "error": "page.waitForEvent: Timeout 25000ms exceeded while waiting for event \"download\"\n=========================== logs ===========================\nwaiting for event \"download\"\n============================================================",
+          "feedback": [
+            "Failed to convert PDF to SVG. Failed to load PyMuPDF from CDN: Failed to fetch dynamically imported module: https://cdn.jsdelivr.net/npm/@bentopdf/pymupdf-wasm@0.11.16/dist/index.js"
+          ]
+        }
+      },
+      "metadata": {
+        "pare": {
+          "inputs": [
+            "f7a51a72e8bf3a748a0af52c0f76d46797444c35a8d88902dac1c980c9edec37"
+          ],
+          "errors": [],
+          "title": "Benchmark REDACTCANARY8342",
+          "report": "redaction.pdf\nChange file\nDocument properties\n\n1 page \u00b7 1 KB \u00b7 Creator: anonymous \u00b7 Producer: ReportLab PDF Library - (opensource)\n\nTitle\nAuthor\nSubject\nKeywords, separated by commas\n\nSaving updates the standard properties and removes the old XMP metadata to avoid conflicting values. It is not a full privacy cleanup; use Protect for that.\n\nEmbedded attachments\nOutput filename\nDownload PDF\nMake the file smaller (high quality)\nExport text\nOriginal PDF\n\u2039\nof 0\n\u203a\n\nOpening preview\u2026"
+        },
+        "bento": {
+          "inputs": [
+            "f7a51a72e8bf3a748a0af52c0f76d46797444c35a8d88902dac1c980c9edec37"
+          ],
+          "errors": [],
+          "file": "bento-properties.json",
+          "sha256": "e14b447a671ba7028d73acaca670e802feb764ef2300c7e06c63bfcd65d95faf",
+          "metadata": {
+            "PDFFormatVersion": "1.3",
+            "Language": "- Not Set -",
+            "EncryptFilterName": "- Not Set -",
+            "IsLinearized": "false",
+            "IsAcroFormPresent": "false",
+            "IsXFAPresent": "false",
+            "IsCollectionPresent": "false",
+            "IsSignaturesPresent": "false",
+            "Author": "anonymous",
+            "CreationDate": "01/01/2000, 10:00:00",
+            "Creator": "anonymous",
+            "Keywords": "",
+            "ModDate": "01/01/2000, 10:00:00",
+            "Producer": "ReportLab PDF Library - (opensource)",
+            "Subject": "unspecified",
+            "Title": "Benchmark REDACTCANARY8342",
+            "Trapped": "False"
+          }
+        }
+      },
+      "read": {
+        "pare": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "error": "locator.waitFor: Timeout 13000ms exceeded.\nCall log:\n  - waiting for locator('#rdsearch') to be visible\n    30 \u00d7 locator resolved to hidden <div hidden=\"\" id=\"rdsearch\" class=\"rdpanel\">\u2026</div>\n",
+          "feedback": []
+        },
+        "bento": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "viewerReady": true,
+          "sha256": "6e1e0d2444c43d8dce4300dc86cb9cb4ad6092710c9b729221f4b49dd4ae59f9",
+          "file": "bento-viewer-copy.pdf"
+        }
+      },
+      "handwritten": {
+        "pare": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "sha256": "2748a0a3d8d5947098dedf35eb0d382a0b6338dfff39bb8d83651d2b24c4f91a",
+          "file": "pare-handwritten.pdf"
+        },
+        "bento": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "error": "locator.evaluateAll: Execution context was destroyed, most likely because of a navigation",
+          "feedback": []
+        }
+      }
+    },
+    "locator-retries": {
+      "annotate": {
+        "pare": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "sha256": "42c1fce549a4b4d555aec1357f57cc2d9d60922a563a0981049bcde6ca6f12cc",
+          "file": "pare-annotation.pdf"
+        },
+        "bento": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "surfaces": [
+            [
+              "IMG",
+              "h-8 w-8",
+              null
+            ],
+            [
+              "IFRAME",
+              null,
+              "position: absolute; display: none;"
+            ],
+            [
+              "IMG",
+              "h-10 w-10 mr-3",
+              null
+            ]
+          ]
+        }
+      },
+      "redact": {
+        "pare": {
+          "inputs": [
+            "f7a51a72e8bf3a748a0af52c0f76d46797444c35a8d88902dac1c980c9edec37"
+          ],
+          "errors": [],
+          "sha256": "94f8be9539f73e9dcba3676b9c20cef32f3c75ed7b4552d5b9ddba4ee5562342",
+          "file": "pare-redacted.pdf"
+        },
+        "bento": {
+          "inputs": [
+            "f7a51a72e8bf3a748a0af52c0f76d46797444c35a8d88902dac1c980c9edec37"
+          ],
+          "errors": [],
+          "buttons": [
+            {
+              "name": null,
+              "title": "",
+              "text": "Products"
+            },
+            {
+              "name": null,
+              "title": "",
+              "text": "Back to Tools"
+            },
+            {
+              "name": null,
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": null,
+              "title": "",
+              "text": "Download Edited PDF"
+            },
+            {
+              "name": null,
+              "title": "",
+              "text": "English"
+            },
+            {
+              "name": "Close 0_redaction.pdf",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Open File",
+              "title": "Open File",
+              "text": ""
+            },
+            {
+              "name": "Document Menu",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Sidebar",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Page Settings",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Zoom Menu",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Zoom Out",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Zoom In",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Toggle Pan Mode",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Toggle Pointer Mode",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Organize Pages",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": null,
+              "title": "",
+              "text": "View"
+            },
+            {
+              "name": null,
+              "title": "",
+              "text": "Annotate"
+            },
+            {
+              "name": null,
+              "title": "",
+              "text": "Shapes"
+            },
+            {
+              "name": null,
+              "title": "",
+              "text": "Redact"
+            },
+            {
+              "name": null,
+              "title": "",
+              "text": "Measure"
+            },
+            {
+              "name": "Search",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Comment",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Redact",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Redaction Sidebar",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Annotation Style",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Undo",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Redo",
+              "title": "",
+              "text": ""
+            }
+          ],
+          "previews": [
+            [
+              "CANVAS",
+              null,
+              "display: none;"
+            ]
+          ]
+        }
+      },
+      "form": {
+        "pare": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "sha256": "843465e5081dd9ab7816d433801b6b93feafba82cd6d0eb47d5eeb5cf4473062",
+          "file": "pare-form.pdf"
+        },
+        "bento": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "error": "locator.fill: Timeout 13000ms exceeded.\nCall log:\n  - waiting for locator('#propName')\n",
+          "feedback": []
+        }
+      }
+    },
+    "pages-view": {
+      "metadata": {
+        "pare": {
+          "inputs": [
+            "f7a51a72e8bf3a748a0af52c0f76d46797444c35a8d88902dac1c980c9edec37"
+          ],
+          "errors": [],
+          "error": "locator.click: Timeout 12000ms exceeded.\nCall log:\n  - waiting for locator('#dttxt')\n    - locator resolved to <button id=\"dttxt\" type=\"button\" class=\"btn ghost pare-standard-secondary\">Export plain text</button>\n  - attempting click action",
+          "feedback": []
+        },
+        "bento": {
+          "inputs": [
+            "f7a51a72e8bf3a748a0af52c0f76d46797444c35a8d88902dac1c980c9edec37"
+          ],
+          "errors": [],
+          "file": "bento-properties.json",
+          "sha256": "e14b447a671ba7028d73acaca670e802feb764ef2300c7e06c63bfcd65d95faf",
+          "metadata": {
+            "PDFFormatVersion": "1.3",
+            "Language": "- Not Set -",
+            "EncryptFilterName": "- Not Set -",
+            "IsLinearized": "false",
+            "IsAcroFormPresent": "false",
+            "IsXFAPresent": "false",
+            "IsCollectionPresent": "false",
+            "IsSignaturesPresent": "false",
+            "Author": "anonymous",
+            "CreationDate": "01/01/2000, 10:00:00",
+            "Creator": "anonymous",
+            "Keywords": "",
+            "ModDate": "01/01/2000, 10:00:00",
+            "Producer": "ReportLab PDF Library - (opensource)",
+            "Subject": "unspecified",
+            "Title": "Benchmark REDACTCANARY8342",
+            "Trapped": "False"
+          }
+        }
+      },
+      "crop": {
+        "pare": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "sha256": "cf443e2967b566e0427772a8872684e4016db9dc70c923ce8e696c6395209eb7",
+          "file": "pare-crop.pdf"
+        },
+        "bento": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "sha256": "d0550ca58c931b2a28de655459c379c2bda7c8dbb65a8cba288f1f8387908f42",
+          "file": "bento-crop.pdf"
+        }
+      },
+      "read": {
+        "pare": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "error": "locator.waitFor: Timeout 13000ms exceeded.\nCall log:\n  - waiting for locator('#rdsearch') to be visible\n    29 \u00d7 locator resolved to hidden <div hidden=\"\" id=\"rdsearch\" class=\"rdpanel\">\u2026</div>\n",
+          "feedback": []
+        },
+        "bento": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "viewerReady": true,
+          "sha256": "6e1e0d2444c43d8dce4300dc86cb9cb4ad6092710c9b729221f4b49dd4ae59f9",
+          "file": "bento-viewer-copy.pdf"
+        }
+      },
+      "handwritten": {
+        "pare": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "sha256": "2748a0a3d8d5947098dedf35eb0d382a0b6338dfff39bb8d83651d2b24c4f91a",
+          "file": "pare-handwritten.pdf"
+        },
+        "bento": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "error": "locator.evaluateAll: Execution context was destroyed, most likely because of a navigation",
+          "feedback": []
+        }
+      }
+    },
+    "receipts": {
+      "sign": {
+        "pare": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "sha256": "d27274aa408f6fb833fc062144c74fe241059052dd244d23ed06298570eea2ca",
+          "file": "pare-signed.pdf"
+        },
+        "bento": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "sha256": "ec03b2c01e815d0c48bcabfacbc38dc10a6d3c8febb9d04e5308e20efe67fec1",
+          "file": "bento-signed.pdf"
+        }
+      },
+      "redact": {
+        "pare": {
+          "inputs": [
+            "f7a51a72e8bf3a748a0af52c0f76d46797444c35a8d88902dac1c980c9edec37"
+          ],
+          "errors": [],
+          "sha256": "14935388abc122b55daaa30899da88f5ade32540411c0484c3f23b6447c24233",
+          "file": "pare-redacted.pdf"
+        },
+        "bento": {
+          "inputs": [
+            "f7a51a72e8bf3a748a0af52c0f76d46797444c35a8d88902dac1c980c9edec37"
+          ],
+          "errors": [],
+          "buttons": [
+            {
+              "name": null,
+              "title": "",
+              "text": "Products"
+            },
+            {
+              "name": null,
+              "title": "",
+              "text": "Back to Tools"
+            },
+            {
+              "name": null,
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": null,
+              "title": "",
+              "text": "Download Edited PDF"
+            },
+            {
+              "name": null,
+              "title": "",
+              "text": "English"
+            },
+            {
+              "name": "Close 0_redaction.pdf",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Open File",
+              "title": "Open File",
+              "text": ""
+            },
+            {
+              "name": "Document Menu",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Sidebar",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Page Settings",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Zoom Menu",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Zoom Out",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Zoom In",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Toggle Pan Mode",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Toggle Pointer Mode",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Organize Pages",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": null,
+              "title": "",
+              "text": "View"
+            },
+            {
+              "name": null,
+              "title": "",
+              "text": "Annotate"
+            },
+            {
+              "name": null,
+              "title": "",
+              "text": "Shapes"
+            },
+            {
+              "name": null,
+              "title": "",
+              "text": "Redact"
+            },
+            {
+              "name": null,
+              "title": "",
+              "text": "Measure"
+            },
+            {
+              "name": "Search",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Comment",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Redact",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Redaction Sidebar",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Annotation Style",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Undo",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Redo",
+              "title": "",
+              "text": ""
+            }
+          ]
+        }
+      },
+      "verify": {
+        "pare": {
+          "inputs": [
+            "d27274aa408f6fb833fc062144c74fe241059052dd244d23ed06298570eea2ca"
+          ],
+          "errors": [],
+          "error": "locator.waitFor: Timeout 13000ms exceeded.\nCall log:\n  - waiting for locator('#verifySummary,#dssigs').filter({ hasText: /signature|tamper|invalid|signed/i }).first() to be visible\n    25 \u00d7 locator resolved to hidden <p hidden=\"\" role=\"status\" id=\"verifySummary\" aria-live=\"polite\">1 matching signature</p>\n",
+          "feedback": []
+        },
+        "bento": {
+          "inputs": [
+            "d27274aa408f6fb833fc062144c74fe241059052dd244d23ed06298570eea2ca"
+          ],
+          "errors": [],
+          "report": "1 signature found \u2022 0 valid Signature 1 Self-Signed: Signer Identity Not Verified Full Coverage Signed By BentoTesting Synthetic QA Issuer BentoTesting Synthetic QA Signed On 28 Nov 2026, 06:45 Valid From 28 Nov 2026, 06:44 Valid Until 5 Dec 2026, 06:44 Reason I approve this document Technical Details Serial Number: 00fbdf828a38477b02 Digest Algorithm: SHA-256 Signature Algorithm: RSA with SHA-256"
+        }
+      },
+      "verify-modified": {
+        "pare": {
+          "inputs": [
+            "58b03503c90ebdafe973b1336633823f3b907c8e1253565deb03b56dc0faa26d"
+          ],
+          "errors": [],
+          "error": "locator.waitFor: Timeout 13000ms exceeded.\nCall log:\n  - waiting for locator('#verifySummary,#dssigs').filter({ hasText: /signature|tamper|invalid|signed/i }).first() to be visible\n    26 \u00d7 locator resolved to hidden <p hidden=\"\" role=\"status\" id=\"verifySummary\" aria-live=\"polite\">1 signature needing review</p>\n",
+          "feedback": []
+        },
+        "bento": {
+          "inputs": [
+            "58b03503c90ebdafe973b1336633823f3b907c8e1253565deb03b56dc0faa26d"
+          ],
+          "errors": [],
+          "report": "1 signature found \u2022 0 valid Signature 1 Invalid: Cryptographic Verification Failed Full Coverage Signed By BentoTesting Synthetic QA Issuer BentoTesting Synthetic QA Signed On 28 Nov 2026, 06:45 Valid From 28 Nov 2026, 06:44 Valid Until 5 Dec 2026, 06:44 Reason I approve this document Technical Details Serial Number: 00fbdf828a38477b02 Digest Algorithm: SHA-256 Signature Algorithm: RSA with SHA-256 Error: Content hash does not match messageDigest attribute: PDF was modified after signing"
+        }
+      }
+    },
+    "redaction-text-retest": {
+      "redact": {
+        "pare": {
+          "inputs": [
+            "f7a51a72e8bf3a748a0af52c0f76d46797444c35a8d88902dac1c980c9edec37"
+          ],
+          "errors": [
+            "Executing inline script violates the following Content Security Policy directive 'script-src 'self' 'wasm-unsafe-eval''. Either the 'unsafe-inline' keyword, a hash ('sha256-qz1n0nNU47NWvkvutYt/Qj9XfJL4cf8bwTaPUwrGAwo='), or a nonce ('nonce-...') is required to enable inline execution. The action has"
+          ],
+          "sha256": "b3bfa343a4f29bc40c9e01ab70627ab985cb9bf0399631842cba91f625e14cad",
+          "file": "pare-redacted.pdf"
+        },
+        "bento": {
+          "inputs": [
+            "f7a51a72e8bf3a748a0af52c0f76d46797444c35a8d88902dac1c980c9edec37"
+          ],
+          "errors": [
+            "Failed to load resource: net::ERR_FAILED"
+          ],
+          "sha256": "7094d99526149df01aac951db691f1ee3a8a8021e3153444e259b3bcc1263529",
+          "file": "bento-redacted.pdf"
+        }
+      }
+    },
+    "registry-retest": {
+      "redact": {
+        "pare": {
+          "inputs": [
+            "f7a51a72e8bf3a748a0af52c0f76d46797444c35a8d88902dac1c980c9edec37"
+          ],
+          "errors": [
+            "Executing inline script violates the following Content Security Policy directive 'script-src 'self' 'wasm-unsafe-eval''. Either the 'unsafe-inline' keyword, a hash ('sha256-qz1n0nNU47NWvkvutYt/Qj9XfJL4cf8bwTaPUwrGAwo='), or a nonce ('nonce-...') is required to enable inline execution. The action has"
+          ],
+          "sha256": "c7a37c384aca38eda5d64b8555977b323d4ebe860f53bcf6474c54aa79c177b1",
+          "file": "pare-redacted.pdf"
+        },
+        "bento": {
+          "inputs": [
+            "f7a51a72e8bf3a748a0af52c0f76d46797444c35a8d88902dac1c980c9edec37"
+          ],
+          "errors": [
+            "Failed to load resource: net::ERR_FAILED"
+          ],
+          "modules": {
+            "redaction": {
+              "api": [
+                "queueCurrentSelectionAsPending",
+                "enableRedact",
+                "toggleRedact",
+                "isRedactActive",
+                "endRedact",
+                "enableMarqueeRedact",
+                "toggleMarqueeRedact",
+                "isMarqueeRedactActive",
+                "enableRedactSelection",
+                "toggleRedactSelection",
+                "isRedactSelectionActive",
+                "addPending",
+                "removePending",
+                "clearPending",
+                "commitAllPending",
+                "commitPending",
+                "selectPending",
+                "getSelectedPending",
+                "deselectPending",
+                "getState",
+                "forDocument",
+                "onPendingChange",
+                "onSelectedChange",
+                "onRedactionEvent",
+                "onStateChange"
+              ],
+              "methods": [
+                "constructor",
+                "setupRedactionModes",
+                "setupModeChangeListener",
+                "onDocumentLoadingStarted",
+                "onDocumentLoaded",
+                "onDocumentClosed",
+                "initialize",
+                "buildCapability",
+                "createRedactionScope",
+                "getPendingFromAnnotations",
+                "getDocumentState",
+                "getDocumentStateOrThrow",
+                "syncFromAnnotationCreate",
+                "syncFromAnnotationUpdate",
+                "syncFromAnnotationDelete",
+                "syncFromAnnotationLoad",
+                "syncSelectionFromAnnotation",
+                "addPendingItems",
+                "removePendingItem",
+                "clearPendingItems",
+                "selectPending",
+                "getSelectedPending",
+                "deselectPending",
+                "enableRedactSelection",
+                "toggleRedactSelection",
+                "isRedactSelectionActive",
+                "enableMarqueeRedact",
+                "toggleMarqueeRedact",
+                "isMarqueeRedactActive",
+                "enableRedact",
+                "toggleRedact",
+                "isRedactActive",
+                "endRedact",
+                "onRedactionSelectionChange",
+                "onRedactionMarqueeChange",
+                "getPreviewStrokeColor",
+                "queueCurrentSelectionAsPending",
+                "commitPendingOne",
+                "commitPendingOneLegacy",
+                "applyRedactionAnnotationMode",
+                "commitAllPending",
+                "commitAllPendingLegacy",
+                "applyAllRedactionsAnnotationMode",
+                "createRedactAnnotationsFromSelection",
+                "createLegacyRedactionsFromSelection",
+                "createRedactionsFromSelection",
+                "createRedactAnnotationFromArea",
+                "redactionItemToAnnotation",
+                "annotationToRedactionItem",
+                "emitPendingChange",
+                "emitSelectedChange",
+                "emitStateChange",
+                "onStoreUpdated",
+                "destroy"
+              ],
+              "state": {
+                "isRedacting": true,
+                "activeType": "redact",
+                "pending": {},
+                "pendingCount": 0,
+                "selected": null
+              }
+            },
+            "annotation": {
+              "api": [
+                "getAnnotationAuthor",
+                "setAnnotationAuthor",
+                "getActiveTool",
+                "setActiveTool",
+                "getState",
+                "getPageAnnotations",
+                "getSelectedAnnotation",
+                "getSelectedAnnotations",
+                "getSelectedAnnotationIds",
+                "getAnnotationById",
+                "selectAnnotation",
+                "toggleSelection",
+                "addToSelection",
+                "removeFromSelection",
+                "setSelection",
+                "deselectAnnotation",
+                "importAnnotations",
+                "createAnnotation",
+                "updateAnnotation",
+                "updateAnnotations",
+                "moveAnnotation",
+                "deleteAnnotation",
+                "deleteAnnotations",
+                "purgeAnnotation",
+                "renderAnnotation",
+                "getPageAppearances",
+                "invalidatePageAppearances",
+                "commit",
+                "getAttachedLinks",
+                "hasAttachedLinks",
+                "deleteAttachedLinks",
+                "groupAnnotations",
+                "ungroupAnnotations",
+                "getGroupMembers",
+                "isInGroup",
+                "forDocument",
+                "getTools",
+                "getTool",
+                "addTool",
+                "findToolForAnnotation",
+                "setToolDefaults",
+                "getColorPresets",
+                "addColorPreset",
+                "transformAnnotation",
+                "registerPatchFunction",
+                "onStateChange",
+                "onActiveToolChange",
+                "onAnnotationEvent",
+                "onToolsChange"
+              ],
+              "methods": [
+                "constructor",
+                "onDocumentLoadingStarted",
+                "onDocumentLoaded",
+                "onDocumentRefreshed",
+                "onDocumentClosed",
+                "registerHandlerFactories",
+                "registerSelectionHandlerFactories",
+                "registerBuiltInPatches",
+                "initialize",
+                "registerInteractionForTool",
+                "buildCapability",
+                "createAnnotationScope",
+                "onStoreUpdated",
+                "registerPatchFunction",
+                "transformAnnotation",
+                "registerPageHandlers",
+                "getDocumentState",
+                "getAllAnnotations",
+                "getPageAnnotations",
+                "getSelectedAnnotation",
+                "getAnnotationById",
+                "renderAnnotation",
+                "getPageAppearances",
+                "invalidatePageAppearances",
+                "invalidateAnnotationAppearance",
+                "importAnnotations",
+                "processImportQueue",
+                "processImportItems",
+                "createAnnotation",
+                "buildPatch",
+                "updateAnnotation",
+                "deleteAnnotation",
+                "deleteAnnotationsMethod",
+                "purgeAnnotationMethod",
+                "selectAnnotation",
+                "deselectAnnotation",
+                "updateAnnotationSelectionActivity",
+                "getSelectedAnnotationsMethod",
+                "getSelectedAnnotationIdsMethod",
+                "toggleSelectionMethod",
+                "addToSelectionMethod",
+                "removeFromSelectionMethod",
+                "setSelectionMethod",
+                "getAttachedLinksMethod",
+                "hasAttachedLinksMethod",
+                "deleteAttachedLinksMethod",
+                "groupAnnotationsMethod",
+                "ungroupAnnotationsMethod",
+                "getGroupMembersMethod",
+                "isInGroupMethod",
+                "getGroupingActionMethod",
+                "computeCombinedConstraints",
+                "clampDelta",
+                "startDrag",
+                "computeDragPreviewPatches",
+                "updateDrag",
+                "commitDrag",
+                "cancelDrag",
+                "getDragState",
+                "onDragChange",
+                "computeUnifiedGroupBoundingBox",
+                "computeUnifiedRelativePositions",
+                "computeUnifiedResizedRects",
+                "computeResizePreviewPatches",
+                "startResize",
+                "updateResize",
+                "commitResize",
+                "cancelResize",
+                "getResizeState",
+                "onResizeChange",
+                "cloneRect",
+                "translateRect",
+                "normalizeAngle",
+                "normalizeDelta",
+                "buildRotationParticipants",
+                "computeRotatePreviewPatches",
+                "startRotation",
+                "updateRotation",
+                "commitRotation",
+                "cancelRotation",
+                "getRotateState",
+                "onRotateChange",
+                "updateAnnotationsMethod",
+                "moveAnnotationsMethod",
+                "moveAnnotationMethod",
+                "getActiveTool",
+                "setActiveTool",
+                "getTool",
+                "findToolForAnnotation",
+                "collectPendingChanges",
+                "executeCommitBatch",
+                "emitCommitEvents",
+                "acquireCommitLock",
+                "releaseCommitLock",
+                "commit"
+              ],
+              "state": null
+            },
+            "document-manager": {
+              "api": [
+                "openFileDialog",
+                "openDocumentUrl",
+                "openDocumentBuffer",
+                "retryDocument",
+                "closeDocument",
+                "closeAllDocuments",
+                "setActiveDocument",
+                "getActiveDocumentId",
+                "getActiveDocument",
+                "getDocumentOrder",
+                "moveDocument",
+                "swapDocuments",
+                "getDocument",
+                "getDocumentState",
+                "getOpenDocuments",
+                "isDocumentOpen",
+                "getDocumentCount",
+                "getDocumentIndex",
+                "setDocumentEncryption",
+                "unlockOwnerPermissions",
+                "removeEncryption",
+                "onDocumentOpened",
+                "onDocumentClosed",
+                "onDocumentError",
+                "onActiveDocumentChanged",
+                "onDocumentOrderChanged"
+              ],
+              "methods": [
+                "constructor",
+                "buildCapability",
+                "isDocumentOpen",
+                "onDocumentLoaded",
+                "onDocumentClosed",
+                "onActiveDocumentChanged",
+                "onCoreStoreUpdated",
+                "onOpenFileRequest",
+                "openDocumentUrl",
+                "openDocumentBuffer",
+                "retryDocument",
+                "openFileDialog",
+                "closeDocument",
+                "closeAllDocuments",
+                "setDocumentEncryption",
+                "unlockOwnerPermissions",
+                "removeEncryption",
+                "checkDocumentLimit",
+                "validateRetry",
+                "retryUrlDocument",
+                "retryBufferDocument",
+                "handleLoadTask",
+                "handleLoadError",
+                "generateDocumentId",
+                "extractNameFromUrl",
+                "initialize",
+                "destroy"
+              ]
+            },
+            "viewport": {
+              "api": [
+                "getViewportGap",
+                "getMetrics",
+                "scrollTo",
+                "isScrolling",
+                "isSmoothScrolling",
+                "isGated",
+                "hasGate",
+                "getGates",
+                "forDocument",
+                "gate",
+                "releaseGate",
+                "isViewportMounted",
+                "onViewportChange",
+                "onViewportResize",
+                "onScrollChange",
+                "onScrollActivity",
+                "onGateChange"
+              ],
+              "methods": [
+                "constructor",
+                "onDocumentLoadingStarted",
+                "onDocumentClosed",
+                "buildCapability",
+                "createViewportScope",
+                "registerViewport",
+                "unregisterViewport",
+                "setViewportResizeMetrics",
+                "setViewportScrollMetrics",
+                "onScrollRequest",
+                "gate",
+                "releaseGate",
+                "getViewportState",
+                "getMetrics",
+                "isScrolling",
+                "isSmoothScrolling",
+                "isGated",
+                "hasGate",
+                "getGates",
+                "scrollTo",
+                "bumpScrollActivity",
+                "onStoreUpdated",
+                "initialize",
+                "destroy"
+              ]
+            },
+            "scroll": {
+              "api": [
+                "getCurrentPage",
+                "getTotalPages",
+                "getPageChangeState",
+                "scrollToPage",
+                "scrollToNextPage",
+                "scrollToPreviousPage",
+                "getMetrics",
+                "getLayout",
+                "getRectPositionForPage",
+                "forDocument",
+                "setScrollStrategy",
+                "getPageGap",
+                "onPageChange",
+                "onScroll",
+                "onLayoutChange",
+                "onLayoutReady",
+                "onPageChangeState",
+                "onStateChange"
+              ],
+              "methods": [
+                "constructor",
+                "onDocumentLoadingStarted",
+                "onDocumentLoaded",
+                "onDocumentClosed",
+                "onScaleChanged",
+                "onRotationChanged",
+                "onDocumentRefreshed",
+                "onScrollerData",
+                "getScrollerLayout",
+                "setLayoutReady",
+                "clearLayoutReady",
+                "buildCapability",
+                "createScrollScope",
+                "getDocumentState",
+                "getDocumentStateOrThrow",
+                "getStrategy",
+                "createStrategy",
+                "createDocumentState",
+                "startPageChange",
+                "completePageChange",
+                "computeLayout",
+                "computeMetrics",
+                "commitMetrics",
+                "pushScrollerLayout",
+                "refreshDocumentLayout",
+                "getSpreadPagesWithRotatedSize",
+                "getCurrentPage",
+                "getTotalPages",
+                "getPageChangeState",
+                "scrollToPage",
+                "scrollToNextPage",
+                "scrollToPreviousPage",
+                "getMetrics",
+                "getLayout",
+                "getRectPositionForPage",
+                "setScrollStrategyForDocument",
+                "onStoreUpdated",
+                "initialize",
+                "destroy"
+              ]
+            },
+            "render": {
+              "api": [
+                "renderPage",
+                "renderPageRect",
+                "renderPageRaw",
+                "renderPageRectRaw",
+                "forDocument"
+              ],
+              "methods": [
+                "constructor",
+                "buildCapability",
+                "createRenderScope",
+                "renderPage",
+                "renderPageRect",
+                "renderPageRaw",
+                "renderPageRectRaw",
+                "initialize",
+                "destroy"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "stamp-sign-retest": {
+      "stamp": {
+        "pare": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "sha256": "c23cfcfdb218eead326c2a118759f419cc6e454deab3d8723e7739927e7a83eb",
+          "file": "pare-stamp.pdf"
+        },
+        "bento": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "buttons": [
+            [
+              "products-menu-button",
+              null,
+              "Products"
+            ],
+            [
+              "back-to-tools",
+              null,
+              "Back to Tools"
+            ],
+            [
+              "",
+              null,
+              ""
+            ],
+            [
+              "save-stamped-btn",
+              null,
+              "Save Stamped PDF"
+            ],
+            [
+              "",
+              null,
+              "English"
+            ]
+          ],
+          "heading": [
+            "Add Stamps",
+            "Stamp Editor",
+            "How It Works",
+            "Related PDF Tools",
+            "Frequently Asked Questions"
+          ]
+        }
+      },
+      "handwritten": {
+        "pare": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "sha256": "2748a0a3d8d5947098dedf35eb0d382a0b6338dfff39bb8d83651d2b24c4f91a",
+          "file": "pare-handwritten.pdf"
+        },
+        "bento": {
+          "inputs": [
+            "8511a36e0b19abc7a38374446c5e6f761232f401c7fd96628446f86e948c3ac7"
+          ],
+          "errors": [],
+          "error": "locator.click: Timeout 13000ms exceeded.\nCall log:\n  - waiting for locator('#canvas-container-sign iframe').contentFrame().locator('#addSignatureAddButton')\n    - locator resolved to <button tabindex=\"0\" type=\"button\" class=\"primaryButton\" id=\"addSignatureAddButton\">\u2026</button>\n  - attempting click action",
+          "feedback": []
+        }
+      }
+    },
+    "validation-redaction": {
+      "verify": {
+        "pare": {
+          "inputs": [
+            "d27274aa408f6fb833fc062144c74fe241059052dd244d23ed06298570eea2ca"
+          ],
+          "errors": [],
+          "report": "1 matching signature \u2713 Valid signature \u00b7 BentoTesting Synthetic QAThe document hasn\u2019t changed since it was signed. Signed 28/11/2026 06:45. The signer\u2019s identity is self-declared (personal certificate), not confirmed by a certificate authority."
+        },
+        "bento": {
+          "inputs": [
+            "d27274aa408f6fb833fc062144c74fe241059052dd244d23ed06298570eea2ca"
+          ],
+          "errors": [],
+          "report": "1 signature found \u2022 0 valid Signature 1 Self-Signed: Signer Identity Not Verified Full Coverage Signed By BentoTesting Synthetic QA Issuer BentoTesting Synthetic QA Signed On 28 Nov 2026, 06:45 Valid From 28 Nov 2026, 06:44 Valid Until 5 Dec 2026, 06:44 Reason I approve this document Technical Details Serial Number: 00fbdf828a38477b02 Digest Algorithm: SHA-256 Signature Algorithm: RSA with SHA-256"
+        }
+      },
+      "verify-modified": {
+        "pare": {
+          "inputs": [
+            "58b03503c90ebdafe973b1336633823f3b907c8e1253565deb03b56dc0faa26d"
+          ],
+          "errors": [],
+          "report": "1 signature needing review \u2717 Signature problem \u00b7 BentoTesting Synthetic QAThe document was changed after signing. Signed 28/11/2026 06:45. The signer\u2019s identity is self-declared (personal certificate), not confirmed by a certificate authority."
+        },
+        "bento": {
+          "inputs": [
+            "58b03503c90ebdafe973b1336633823f3b907c8e1253565deb03b56dc0faa26d"
+          ],
+          "errors": [],
+          "report": "1 signature found \u2022 0 valid Signature 1 Invalid: Cryptographic Verification Failed Full Coverage Signed By BentoTesting Synthetic QA Issuer BentoTesting Synthetic QA Signed On 28 Nov 2026, 06:45 Valid From 28 Nov 2026, 06:44 Valid Until 5 Dec 2026, 06:44 Reason I approve this document Technical Details Serial Number: 00fbdf828a38477b02 Digest Algorithm: SHA-256 Signature Algorithm: RSA with SHA-256 Error: Content hash does not match messageDigest attribute: PDF was modified after signing"
+        }
+      },
+      "redact": {
+        "pare": {
+          "inputs": [
+            "f7a51a72e8bf3a748a0af52c0f76d46797444c35a8d88902dac1c980c9edec37"
+          ],
+          "errors": [],
+          "sha256": "c5d829c40460b22952a45c2804d8756cb7b6d01edb82b35b9a6d7a1376a18c7c",
+          "file": "pare-redacted.pdf"
+        },
+        "bento": {
+          "inputs": [
+            "f7a51a72e8bf3a748a0af52c0f76d46797444c35a8d88902dac1c980c9edec37"
+          ],
+          "errors": [],
+          "buttons": [
+            {
+              "name": null,
+              "title": "",
+              "text": "Products"
+            },
+            {
+              "name": null,
+              "title": "",
+              "text": "Back to Tools"
+            },
+            {
+              "name": null,
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": null,
+              "title": "",
+              "text": "Download Edited PDF"
+            },
+            {
+              "name": null,
+              "title": "",
+              "text": "English"
+            },
+            {
+              "name": "Close 0_redaction.pdf",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Open File",
+              "title": "Open File",
+              "text": ""
+            },
+            {
+              "name": "Document Menu",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Sidebar",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Page Settings",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Zoom Menu",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Zoom Out",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Zoom In",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Toggle Pan Mode",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Toggle Pointer Mode",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Organize Pages",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": null,
+              "title": "",
+              "text": "View"
+            },
+            {
+              "name": null,
+              "title": "",
+              "text": "Annotate"
+            },
+            {
+              "name": null,
+              "title": "",
+              "text": "Shapes"
+            },
+            {
+              "name": null,
+              "title": "",
+              "text": "Redact"
+            },
+            {
+              "name": null,
+              "title": "",
+              "text": "Measure"
+            },
+            {
+              "name": "Search",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Comment",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Redact",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Redaction Sidebar",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Annotation Style",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Undo",
+              "title": "",
+              "text": ""
+            },
+            {
+              "name": "Redo",
+              "title": "",
+              "text": ""
+            }
+          ],
+          "previews": []
+        }
+      }
+    }
+  }
+}
