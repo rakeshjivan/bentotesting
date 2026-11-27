@@ -1,0 +1,329 @@
+[
+  {
+    "file": "SimpleNormal.xlsx",
+    "inputSha256": "6b300c76d7b6ba32e45c40086f5c8cea4b269946f7786a73e0d6f08c3acfe1e4",
+    "pare": {
+      "product": "pare",
+      "file": "SimpleNormal.xlsx",
+      "inputSha256": "6b300c76d7b6ba32e45c40086f5c8cea4b269946f7786a73e0d6f08c3acfe1e4",
+      "pages": 2,
+      "outputSha256": "c6fc07f8e372b8f1d9bf7023085ea5f7197ef026153eeca7e69f3658f4ab964d",
+      "diagnostics": [],
+      "referencePages": 2,
+      "missingWords": {
+        "1": 1
+      },
+      "extraWords": {
+        "01": 1
+      },
+      "pagesCompared": [
+        {
+          "referencePt": [
+            595.3,
+            841.89
+          ],
+          "outputPt": [
+            595.3,
+            841.9
+          ],
+          "rgbMAE": 0.1324
+        },
+        {
+          "referencePt": [
+            595.3,
+            841.89
+          ],
+          "outputPt": [
+            595.3,
+            841.9
+          ],
+          "rgbMAE": 0.2952
+        }
+      ]
+    },
+    "desktopReferenceSha256": "3f8cbaf91ad0578b9d225b82acc71c2ccb20a0d372f0f558c35991797bd67873",
+    "bento": {
+      "product": "bento",
+      "file": "SimpleNormal.xlsx",
+      "inputSha256": "6b300c76d7b6ba32e45c40086f5c8cea4b269946f7786a73e0d6f08c3acfe1e4",
+      "pages": 2,
+      "outputSha256": "0f6fc1b5644a96529f3bc3594c787716b43178ef4bb40b6845535afb3e625a27",
+      "diagnostics": [],
+      "referencePages": 2,
+      "missingWords": {
+        "01": 1
+      },
+      "extraWords": {
+        "1": 1
+      },
+      "pagesCompared": [
+        {
+          "referencePt": [
+            595.3,
+            841.89
+          ],
+          "outputPt": [
+            612.0,
+            792.0
+          ],
+          "rgbMAE": null
+        },
+        {
+          "referencePt": [
+            595.3,
+            841.89
+          ],
+          "outputPt": [
+            612.0,
+            792.0
+          ],
+          "rgbMAE": null
+        }
+      ]
+    }
+  },
+  {
+    "file": "simple-monthly-budget.xlsx",
+    "inputSha256": "cae00c6894b95743017aeded4186f15a12c2d8382d71760029df490d58197db6",
+    "pare": {
+      "product": "pare",
+      "file": "simple-monthly-budget.xlsx",
+      "inputSha256": "cae00c6894b95743017aeded4186f15a12c2d8382d71760029df490d58197db6",
+      "pages": 2,
+      "outputSha256": "11c7b627ba91708ddbd73bbbbae192e2cad43742f07b1c73ddf1867205699bf1",
+      "diagnostics": [],
+      "referencePages": 2,
+      "missingWords": {
+        "1": 2,
+        "2": 2,
+        "3,750": 2,
+        "2,336": 2,
+        "0": 2,
+        "500": 2,
+        "1,000": 2,
+        "1,500": 2,
+        "2,000": 2,
+        "2,500": 2,
+        "3,000": 2,
+        "3,500": 2,
+        "4,000": 2,
+        "need": 1,
+        "to": 1,
+        "add": 1,
+        "more": 1,
+        "entries": 1,
+        "start": 1,
+        "typing": 1,
+        "below": 1,
+        "the": 2,
+        "last": 1,
+        "entry": 1,
+        "and": 1,
+        "table": 1,
+        "will": 1,
+        "automatically": 1,
+        "expand": 1,
+        "when": 1,
+        "you": 1,
+        "press": 1,
+        "enter": 1
+      },
+      "extraWords": {
+        "2336": 1
+      },
+      "pagesCompared": [
+        {
+          "referencePt": [
+            792.0,
+            612.0
+          ],
+          "outputPt": [
+            841.9,
+            595.3
+          ],
+          "rgbMAE": null
+        },
+        {
+          "referencePt": [
+            792.0,
+            612.0
+          ],
+          "outputPt": [
+            841.9,
+            595.3
+          ],
+          "rgbMAE": null
+        }
+      ]
+    },
+    "desktopReferenceSha256": "bce85e717959c3bffd81a8d0d6522cb697b645d709c14501afbc72e12bf0b886",
+    "bento": {
+      "product": "bento",
+      "file": "simple-monthly-budget.xlsx",
+      "inputSha256": "cae00c6894b95743017aeded4186f15a12c2d8382d71760029df490d58197db6",
+      "pages": 2,
+      "outputSha256": "1fbe35c83e238b399b4962d8477a74285d87db202f9645652a790438b15bb8a8",
+      "diagnostics": [],
+      "referencePages": 2,
+      "missingWords": {},
+      "extraWords": {},
+      "pagesCompared": [
+        {
+          "referencePt": [
+            792.0,
+            612.0
+          ],
+          "outputPt": [
+            792.0,
+            612.0
+          ],
+          "rgbMAE": 6.694
+        },
+        {
+          "referencePt": [
+            792.0,
+            612.0
+          ],
+          "outputPt": [
+            792.0,
+            612.0
+          ],
+          "rgbMAE": 0.4456
+        }
+      ]
+    }
+  },
+  {
+    "file": "sample.pptx",
+    "inputSha256": "108d7219130a8460298896f45ff777dfe52b8b5527a4b4628b10731ed01d6a8e",
+    "pare": {
+      "product": "pare",
+      "file": "sample.pptx",
+      "inputSha256": "108d7219130a8460298896f45ff777dfe52b8b5527a4b4628b10731ed01d6a8e",
+      "pages": 2,
+      "outputSha256": "84bcc13cc3cbdf70d0f0e6a13643428360d03747d8bdffc3bb96a52e887e68e6",
+      "diagnostics": [],
+      "referencePages": 2,
+      "missingWords": {
+        "tempus": 1,
+        "posuere": 1
+      },
+      "extraWords": {
+        "tempusposuere": 1
+      },
+      "pagesCompared": [
+        {
+          "referencePt": [
+            720.0,
+            540.0
+          ],
+          "outputPt": [
+            720.0,
+            540.0
+          ],
+          "rgbMAE": 5.0423
+        },
+        {
+          "referencePt": [
+            720.0,
+            540.0
+          ],
+          "outputPt": [
+            720.0,
+            540.0
+          ],
+          "rgbMAE": 3.8007
+        }
+      ]
+    },
+    "desktopReferenceSha256": "d9537714ba1c3273c461c304475c91fa3b9e1135290e7674064f12d2718879dd",
+    "bento": {
+      "product": "bento",
+      "file": "sample.pptx",
+      "inputSha256": "108d7219130a8460298896f45ff777dfe52b8b5527a4b4628b10731ed01d6a8e",
+      "pages": 2,
+      "outputSha256": "9108a7dfbf682ca45a8a715621b55d2e5d91f63dc79c8c1a9a4143744501963b",
+      "diagnostics": [],
+      "referencePages": 2,
+      "missingWords": {},
+      "extraWords": {},
+      "pagesCompared": [
+        {
+          "referencePt": [
+            720.0,
+            540.0
+          ],
+          "outputPt": [
+            720.0,
+            540.0
+          ],
+          "rgbMAE": 0.0386
+        },
+        {
+          "referencePt": [
+            720.0,
+            540.0
+          ],
+          "outputPt": [
+            720.0,
+            540.0
+          ],
+          "rgbMAE": 0.0122
+        }
+      ]
+    }
+  },
+  {
+    "file": "table-with-theme.pptx",
+    "inputSha256": "571d0cd2e1e9767249b3a02544c7771c883c48bb191264409729c7cec574ab48",
+    "pare": {
+      "product": "pare",
+      "file": "table-with-theme.pptx",
+      "inputSha256": "571d0cd2e1e9767249b3a02544c7771c883c48bb191264409729c7cec574ab48",
+      "pages": 1,
+      "outputSha256": "8f6fd90fd0c70e8517c66bf9d0e71a40234b443c562788de7a733b56a80faba7",
+      "diagnostics": [],
+      "referencePages": 1,
+      "missingWords": {},
+      "extraWords": {},
+      "pagesCompared": [
+        {
+          "referencePt": [
+            960.01,
+            540.0
+          ],
+          "outputPt": [
+            960.0,
+            540.0
+          ],
+          "rgbMAE": null
+        }
+      ]
+    },
+    "desktopReferenceSha256": "f084a98f8dff3b9b40401aba90fc693d97a50bb6b10516a719d79d2a080f315a",
+    "bento": {
+      "product": "bento",
+      "file": "table-with-theme.pptx",
+      "inputSha256": "571d0cd2e1e9767249b3a02544c7771c883c48bb191264409729c7cec574ab48",
+      "pages": 1,
+      "outputSha256": "51c3697ec535064cc935d5ee7a1579a2d85d71895c0157e1cec90cb96c829cdd",
+      "diagnostics": [],
+      "referencePages": 1,
+      "missingWords": {},
+      "extraWords": {},
+      "pagesCompared": [
+        {
+          "referencePt": [
+            960.01,
+            540.0
+          ],
+          "outputPt": [
+            960.01,
+            540.0
+          ],
+          "rgbMAE": 0.1352
+        }
+      ]
+    }
+  }
+]
