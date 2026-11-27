@@ -1,0 +1,29 @@
+{
+  "fileBytes": 750001492,
+  "sharedStreamBytes": 1000000,
+  "documentStreamBytes": 2000000,
+  "overheadOrUnattributedBytes": 1492,
+  "pages": [
+    {
+      "page": 1,
+      "exclusiveBytes": 650000000,
+      "sharedBytesReferenced": 1000000,
+      "exclusiveByType": {
+        "video": 650000000
+      },
+      "oversized": true,
+      "mediaDetected": true
+    },
+    {
+      "page": 2,
+      "exclusiveBytes": 97000000,
+      "sharedBytesReferenced": 1000000,
+      "exclusiveByType": {
+        "image": 97000000
+      },
+      "oversized": false,
+      "mediaDetected": false
+    }
+  ],
+  "bytesRead": 72034
+}

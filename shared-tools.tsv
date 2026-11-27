@@ -1,0 +1,50 @@
+tool	pare	bento	verification
+Merge PDFs	#organise:tabOrganise	merge-pdf	Page order; internal and external links
+Split PDF	#organise:tabOrganise	split-pdf	Page selection; single file and separate outputs
+Organise pages	#organise:tabOrganise	organize-pdf	Mixed-page reorder; page geometry and destinations
+Extract pages	#organise:tabOrganise	extract-pages	Page selection; internal links within subset
+Remove pages	#organise:tabOrganise	delete-pages	Page count; surviving bookmarks
+Rotate pages	#organise:tabOrganise	rotate-pdf	Geometry; annotation placement
+N-up	#handout:tabHandout	n-up-pdf	Reading order; page layout
+Booklet	#handout:tabHandout	pdf-booklet	Imposition and duplex sequence
+View PDF	#read:tabRead	edit-pdf	First page; search; zoom; keyboard
+Compare PDFs	#compare:tabCompare	compare-pdfs	Known small visual and text changes
+View metadata	#details:tabDetails	view-metadata	Unicode title; dates; page sizes
+Annotate PDF	#annotate:tabAnnotate	edit-pdf	Freehand and shapes; reopen as annotations
+Edit PDF text	#edit:tabEdit	edit-pdf-text	Existing Edit PDF benchmark
+Make fillable	#fill:tabFill	form-creator	Types; field names; widgets; interactive reopen
+Fill PDF form	#fillform:tabFillForm	form-filler	AcroForm and XFA coverage; values and appearance
+Page numbers	#pagetools:tabPages	page-numbers	Numbering offset; position on rotated pages
+Bates numbering	#pagetools:tabPages	bates-numbering	Prefix, sequence and padding
+Watermark	#stamp:tabStamp	add-watermark	Opacity and placement; original text searchable
+Stamp	#stamp:tabStamp	add-stamps	Appearance; print placement
+Crop PDF	#pagetools:tabPages	crop-pdf	CropBox on rotated pages; print view
+Flatten PDF	#protect:tabProtect	flatten-pdf	Appearances preserved; field interactivity removed
+Remove blank pages	#pagetools:tabPages	remove-blank-pages	True blank vs faint marks
+Redact PDF	#redact:tabRedact	edit-pdf	Remove synthetic canary from saved content and metadata
+Workflow presets	#flow:tabFlow	pdf-workflow	Repeat an equivalent multi-step document pipeline
+Images to PDF	#imagepdf:tabImagePdf	image-to-pdf	Order; transparency; EXIF orientation
+JPG to PDF	#imagepdf:tabImagePdf	jpg-to-pdf	Color and orientation; image fidelity
+PNG to PDF	#imagepdf:tabImagePdf	png-to-pdf	Alpha and image fidelity
+Word to PDF	/office-conversions.html	word-to-pdf	Microsoft Word reference; pagination and text
+Excel to PDF	/office-conversions.html	excel-to-pdf	Print area; hidden cells; formula values
+PowerPoint to PDF	/office-conversions.html	powerpoint-to-pdf	Fidelity; charts; slide size
+PDF to JPG	#images:tabImages	pdf-to-jpg	Resolution; color; rotation
+PDF to PNG	#images:tabImages	pdf-to-png	Resolution; alpha; rotation
+PDF to SVG	/vector.html	pdf-to-svg	Vector/text semantics and independent render
+Extract images	#extract-images:extractDialog	extract-images	Embedded assets and image masks
+PDF to Excel	#pdf-excel:tabExcel	pdf-to-excel	Cells; merged headers; numerical values
+Extract tables	#pdf-excel:tabExcel	extract-tables	Headers; rows; values; formats
+PDF to Word	#pdf-word:tabToWord	pdf-to-word	Paragraphs; tables; links; layout
+OCR	#ocr:tabOcr	ocr-pdf	Text accuracy; reading order; overlay alignment
+Compress	#compress:tabCompress	compress-pdf	Bytes at equal visual quality; text, links and forms
+Repair	#protect:tabProtect	repair-pdf	Benign malformed xref recovery; output validity
+Protect	#protect:tabProtect	protect-pdf	Open with test password; content preservation
+Unlock	#protect:tabProtect	unlock-pdf	Correct test password; successful reopen
+Handwritten signature	#sign:tabAnnotate	sign-pdf	Appearance placement and output structure
+Digital signature	#dsign:tabDsign	digital-sign-pdf	Generated test identity; independent validation
+Validate signature	#dsign:tabDsign	validate-signature-pdf	Valid and changed synthetic signed PDFs
+Edit metadata	#details:tabDetails	edit-metadata	Unicode changes; metadata preservation
+Remove metadata	#details:tabDetails	remove-metadata	Info and XMP removal; preserved pages
+Sanitize PDF	/scrub.html	sanitize-pdf	Remove synthetic metadata and comments
+PDF/A	#pdfa:tabPdfa	pdf-to-pdfa	Validate PDF/A-2b with veraPDF; text and pixels

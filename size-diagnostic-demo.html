@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PDF size diagnostic</title>
+<style>
+body{font:16px/1.55 system-ui,sans-serif;color:#192339;background:#f5f6fa;margin:0}
+main{max-width:65rem;margin:auto;padding:clamp(1rem,4vw,3rem)}
+h1{font-size:clamp(1.8rem,4vw,2.7rem);margin-bottom:.3em}
+aside{background:#f0e7fc;border:1px solid #b9a1d7;padding:1rem;border-radius:.6rem}
+div{overflow:auto;margin-block:1.5rem;background:white;border:1px solid #d7d9e3;border-radius:.6rem}
+table{border-collapse:collapse;width:100%;min-width:34rem}
+th,td{text-align:left;padding:.75rem;border-bottom:1px solid #e2e4ec}
+thead{background:#eef0f6}
+</style><main>
+<h1>What’s taking up space in this PDF?</h1>
+<p><strong>750.0 MB</strong> total across 2 pages. The PDF was inspected read-only.</p>
+<aside><strong>Page 1 accounts for 650.0 MB of this 750.0 MB PDF.</strong> Embedded media was detected. If the source is a PowerPoint deck, compress the video in the deck and export again. If playback is unnecessary, replace the video with a still image before exporting.</aside>
+<div role="region" aria-label="Size by page" tabindex="0"><table>
+<thead><tr><th>Page</th><th>Exclusive stream data</th><th>Shared data referenced</th><th>Findings</th></tr></thead>
+<tbody><tr><th scope="row">Page 1</th><td>650.0 MB (86.7%)</td><td>1.0 MB</td><td>Oversized page · Embedded media detected · video 650.0 MB</td></tr><tr><th scope="row">Page 2</th><td>97.0 MB (12.9%)</td><td>1.0 MB</td><td>image 97.0 MB</td></tr></tbody></table></div>
+<p>Shared stream data counted once <strong>1.0 MB</strong>.
+Document-level stream data <strong>2.0 MB</strong>.
+Structure or unattributed data <strong>1.5 kB</strong>.</p>
+<p>Sizes describe stored bytes and are estimates of contribution, not predicted export savings.
+Media detection uses PDF structure and declared content types. This report does not play embedded media.</p>
+</main></html>

@@ -1,0 +1,130 @@
+{
+  "browser": "158.0.8127.88",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "pareIndexSha256": "83a1448ab26f8aba0dd820ccf9f370083e1bfd08f161544804d7a3d3f7e3fee9",
+  "bentoRevision": "f1d685bcf607c904f0c6fb385e8048974a2bc8b0",
+  "rows": [
+    {
+      "tool": "Merge PDFs",
+      "pareRoute": "#organise:tabOrganise",
+      "bentoRoute": "merge-pdf",
+      "pare": {
+        "opened": true,
+        "output": {
+          "exported": true,
+          "bytes": 1522,
+          "sha256": "2e4bf0070f0f30bdef1d106ed84aada2146da4806764edeb676940f56918f957",
+          "inputs": [
+            "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a",
+            "5c411f8d895d5457b5f1bf2ec908dcfdc671fffc0d84ae7929282986df4be91c"
+          ],
+          "checks": {
+            "text": true,
+            "boxes": true,
+            "rotation": true,
+            "annotations": true
+          }
+        }
+      },
+      "bento": {
+        "opened": true,
+        "output": {
+          "exported": false,
+          "reason": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"download\""
+        }
+      },
+      "verification": "Page order; internal and external links"
+    },
+    {
+      "tool": "Rotate pages",
+      "pareRoute": "#organise:tabOrganise",
+      "bentoRoute": "rotate-pdf",
+      "pare": {
+        "opened": true,
+        "output": {
+          "exported": true,
+          "bytes": 1217,
+          "sha256": "1e054ea0a711e384ca8b945ab0b217fb6c0c816e4d727a853a5f68fbdba1879f",
+          "inputs": [
+            "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a"
+          ],
+          "checks": {
+            "text": true,
+            "boxes": true,
+            "rotation": true,
+            "annotations": true
+          }
+        }
+      },
+      "bento": {
+        "opened": true,
+        "output": {
+          "exported": true,
+          "bytes": 1180,
+          "sha256": "bf5d3509c54f5b06ccd80beea1e5bb169b58a95d5827130c35a1b1de57e63b51",
+          "inputs": [
+            "7b26eb6cfb78e1fd6eb5956a1bb540ea5f156aca34a9e78cead0404bcd7cb05a"
+          ],
+          "checks": {
+            "text": true,
+            "boxes": true,
+            "rotation": true,
+            "annotations": true
+          }
+        }
+      },
+      "verification": "Geometry; annotation placement"
+    },
+    {
+      "tool": "Compress",
+      "pareRoute": "#compress:tabCompress",
+      "bentoRoute": "compress-pdf",
+      "pare": {
+        "opened": true,
+        "output": {
+          "exported": true,
+          "bytes": 362085,
+          "sha256": "c4f51f7ad400917e787036d8809a6a1dd7689ba563364377e854470af878db52",
+          "inputs": [
+            "50a48121fce7bbecc18aaaa41673d957daac32f07aab146b37d819989b89ef84"
+          ],
+          "checks": {
+            "text": true,
+            "boxes": true,
+            "rotation": true,
+            "annotations": true
+          },
+          "rgbMeanAbsoluteErrorAt72dpi": [
+            2.3881
+          ],
+          "inputBytes": 2117790
+        }
+      },
+      "bento": {
+        "opened": true,
+        "output": {
+          "exported": true,
+          "bytes": 198132,
+          "sha256": "6a97b8719fa3c2c2b92570399ef3dc557c7547269cd6aca62b99c40adbb47831",
+          "inputs": [
+            "50a48121fce7bbecc18aaaa41673d957daac32f07aab146b37d819989b89ef84"
+          ],
+          "checks": {
+            "text": true,
+            "boxes": true,
+            "rotation": true,
+            "annotations": true
+          },
+          "rgbMeanAbsoluteErrorAt72dpi": [
+            4.2118
+          ],
+          "inputBytes": 2117790
+        }
+      },
+      "verification": "Bytes at equal visual quality; text, links and forms"
+    }
+  ]
+}

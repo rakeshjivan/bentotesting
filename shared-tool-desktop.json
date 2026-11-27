@@ -1,0 +1,1631 @@
+{
+  "browser": "158.0.8127.88",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "pareIndexSha256": "83a1448ab26f8aba0dd820ccf9f370083e1bfd08f161544804d7a3d3f7e3fee9",
+  "bentoRevision": "f1d685bcf607c904f0c6fb385e8048974a2bc8b0",
+  "rows": [
+    {
+      "tool": "Merge PDFs",
+      "pareRoute": "#organise:tabOrganise",
+      "bentoRoute": "merge-pdf",
+      "pare": {
+        "opened": true,
+        "title": "Organise · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": "odrop",
+              "label": "Choose one or more PDFs PDF · choose or drop files"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Merge PDF Files Free Online - Combine Multiple PDFs | BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Page order; internal and external links"
+    },
+    {
+      "tool": "Split PDF",
+      "pareRoute": "#organise:tabOrganise",
+      "bentoRoute": "split-pdf",
+      "pare": {
+        "opened": true,
+        "title": "Organise · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": "odrop",
+              "label": "Choose one or more PDFs PDF · choose or drop files"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Split PDF Online Free - Extract Pages from a PDF | BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Page selection; single file and separate outputs"
+    },
+    {
+      "tool": "Organise pages",
+      "pareRoute": "#organise:tabOrganise",
+      "bentoRoute": "organize-pdf",
+      "pare": {
+        "opened": true,
+        "title": "Organise · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": "odrop",
+              "label": "Choose one or more PDFs PDF · choose or drop files"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Organize PDF Pages Free - Reorder, Delete, Rotate | BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Mixed-page reorder; page geometry and destinations"
+    },
+    {
+      "tool": "Extract pages",
+      "pareRoute": "#organise:tabOrganise",
+      "bentoRoute": "extract-pages",
+      "pare": {
+        "opened": true,
+        "title": "Organise · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": "odrop",
+              "label": "Choose one or more PDFs PDF · choose or drop files"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Extract Pages from a PDF Free Online | BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Page selection; internal links within subset"
+    },
+    {
+      "tool": "Remove pages",
+      "pareRoute": "#organise:tabOrganise",
+      "bentoRoute": "delete-pages",
+      "pare": {
+        "opened": true,
+        "title": "Organise · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": "odrop",
+              "label": "Choose one or more PDFs PDF · choose or drop files"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Delete Pages from a PDF Free Online | BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Page count; surviving bookmarks"
+    },
+    {
+      "tool": "Rotate pages",
+      "pareRoute": "#organise:tabOrganise",
+      "bentoRoute": "rotate-pdf",
+      "pare": {
+        "opened": true,
+        "title": "Organise · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": "odrop",
+              "label": "Choose one or more PDFs PDF · choose or drop files"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Rotate PDF Online Free - Fix Page Orientation | BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Geometry; annotation placement"
+    },
+    {
+      "tool": "N-up",
+      "pareRoute": "#handout:tabHandout",
+      "bentoRoute": "n-up-pdf",
+      "pare": {
+        "opened": true,
+        "title": "Create handout · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": null,
+              "label": "Choose a PDF. PDF · choose or drop a file"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "N-Up PDF - BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Reading order; page layout"
+    },
+    {
+      "tool": "Booklet",
+      "pareRoute": "#handout:tabHandout",
+      "bentoRoute": "pdf-booklet",
+      "pare": {
+        "opened": true,
+        "title": "Create handout · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": null,
+              "label": "Choose a PDF. PDF · choose or drop a file"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "PDF Booklet - BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Imposition and duplex sequence"
+    },
+    {
+      "tool": "View PDF",
+      "pareRoute": "#read:tabRead",
+      "bentoRoute": "edit-pdf",
+      "pare": {
+        "opened": true,
+        "title": "Read · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": "rddrop",
+              "label": "Choose a PDF PDF · choose or drop a file"
+            },
+            {
+              "id": "rdkeep",
+              "label": "Enable Allow saving on this device in Privacy first."
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Edit PDF Online Free - Annotate, Highlight and Redact | BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "First page; search; zoom; keyboard"
+    },
+    {
+      "tool": "Compare PDFs",
+      "pareRoute": "#compare:tabCompare",
+      "bentoRoute": "compare-pdfs",
+      "pare": {
+        "opened": true,
+        "title": "Compare · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": "cpdrop",
+              "label": "Choose two PDFs Two PDFs · choose or drop both files"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Compare PDFs - BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Known small visual and text changes"
+    },
+    {
+      "tool": "View metadata",
+      "pareRoute": "#details:tabDetails",
+      "bentoRoute": "view-metadata",
+      "pare": {
+        "opened": true,
+        "title": "Document details · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": ".pdf,application/pdf",
+          "controls": [
+            {
+              "id": "dtdrop",
+              "label": "Choose a PDF PDF · choose or drop a file"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "View PDF Metadata - BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Unicode title; dates; page sizes"
+    },
+    {
+      "tool": "Annotate PDF",
+      "pareRoute": "#annotate:tabAnnotate",
+      "bentoRoute": "edit-pdf",
+      "pare": {
+        "opened": true,
+        "title": "Annotate · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": "adrop",
+              "label": "Choose a PDF PDF · choose or drop a file"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Edit PDF Online Free - Annotate, Highlight and Redact | BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Freehand and shapes; reopen as annotations"
+    },
+    {
+      "tool": "Edit PDF text",
+      "pareRoute": "#edit:tabEdit",
+      "bentoRoute": "edit-pdf-text",
+      "pare": {
+        "opened": true,
+        "title": "Edit text · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": "editExample",
+              "label": "Try an editable sample PDF"
+            },
+            {
+              "id": null,
+              "label": "Choose a PDF — tap to pick a file, or drop one here"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Edit Text in a PDF Free - Rewrite with Live Reflow | BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Existing Edit PDF benchmark"
+    },
+    {
+      "tool": "Make fillable",
+      "pareRoute": "#fill:tabFill",
+      "bentoRoute": "form-creator",
+      "pare": {
+        "opened": true,
+        "title": "Make fillable · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": "fdrop",
+              "label": "Choose a PDF PDF · choose or drop a file"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Create PDF Form - BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Types; field names; widgets; interactive reopen"
+    },
+    {
+      "tool": "Fill PDF form",
+      "pareRoute": "#fillform:tabFillForm",
+      "bentoRoute": "form-filler",
+      "pare": {
+        "opened": true,
+        "title": "Fill in a form · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": "fmdrop",
+              "label": "Choose a PDFPDF · choose or drop a file"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "PDF Form Filler - BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "AcroForm and XFA coverage; values and appearance"
+    },
+    {
+      "tool": "Page numbers",
+      "pareRoute": "#pagetools:tabPages",
+      "bentoRoute": "page-numbers",
+      "pare": {
+        "opened": true,
+        "title": "Page tools · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": "pgdrop",
+              "label": "Choose a PDF PDF · choose or drop a file"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Add Page Numbers - BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Numbering offset; position on rotated pages"
+    },
+    {
+      "tool": "Bates numbering",
+      "pareRoute": "#pagetools:tabPages",
+      "bentoRoute": "bates-numbering",
+      "pare": {
+        "opened": true,
+        "title": "Page tools · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": "pgdrop",
+              "label": "Choose a PDF PDF · choose or drop a file"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Bates Numbering Online Free - Add Bates Stamps | BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Prefix, sequence and padding"
+    },
+    {
+      "tool": "Watermark",
+      "pareRoute": "#stamp:tabStamp",
+      "bentoRoute": "add-watermark",
+      "pare": {
+        "opened": true,
+        "title": "Number & watermark · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": "stdrop",
+              "label": "Choose a PDF PDF · choose or drop a file"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Watermark PDF Free - Add Text or Image Watermarks | BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Opacity and placement; original text searchable"
+    },
+    {
+      "tool": "Stamp",
+      "pareRoute": "#stamp:tabStamp",
+      "bentoRoute": "add-stamps",
+      "pare": {
+        "opened": true,
+        "title": "Number & watermark · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": "stdrop",
+              "label": "Choose a PDF PDF · choose or drop a file"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Add Stamps - BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Appearance; print placement"
+    },
+    {
+      "tool": "Crop PDF",
+      "pareRoute": "#pagetools:tabPages",
+      "bentoRoute": "crop-pdf",
+      "pare": {
+        "opened": true,
+        "title": "Page tools · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": "pgdrop",
+              "label": "Choose a PDF PDF · choose or drop a file"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Crop PDF Online Free - Trim Margins and Resize Pages | BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "CropBox on rotated pages; print view"
+    },
+    {
+      "tool": "Flatten PDF",
+      "pareRoute": "#protect:tabProtect",
+      "bentoRoute": "flatten-pdf",
+      "pare": {
+        "opened": true,
+        "title": "Protect · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": "ptdrop",
+              "label": "Choose a PDF PDF · choose or drop a file"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Flatten PDF - Make Forms Non-Editable - BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Appearances preserved; field interactivity removed"
+    },
+    {
+      "tool": "Remove blank pages",
+      "pareRoute": "#pagetools:tabPages",
+      "bentoRoute": "remove-blank-pages",
+      "pare": {
+        "opened": true,
+        "title": "Page tools · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": "pgdrop",
+              "label": "Choose a PDF PDF · choose or drop a file"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Remove Blank Pages - BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "True blank vs faint marks"
+    },
+    {
+      "tool": "Redact PDF",
+      "pareRoute": "#redact:tabRedact",
+      "bentoRoute": "edit-pdf",
+      "pare": {
+        "opened": true,
+        "title": "Redact · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": "rxdrop",
+              "label": "Choose a PDF PDF · choose or drop a file"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Edit PDF Online Free - Annotate, Highlight and Redact | BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Remove synthetic canary from saved content and metadata"
+    },
+    {
+      "tool": "Workflow presets",
+      "pareRoute": "#flow:tabFlow",
+      "bentoRoute": "pdf-workflow",
+      "pare": {
+        "opened": true,
+        "title": "Workflows · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": ".json,application/json",
+          "controls": [
+            {
+              "id": "wfKeep",
+              "label": "Keep workflows on this device…"
+            },
+            {
+              "id": null,
+              "label": "Use"
+            },
+            {
+              "id": null,
+              "label": "Copy and change"
+            },
+            {
+              "id": null,
+              "label": "Use"
+            },
+            {
+              "id": null,
+              "label": "Copy and change"
+            },
+            {
+              "id": null,
+              "label": "Use"
+            },
+            {
+              "id": null,
+              "label": "Copy and change"
+            },
+            {
+              "id": null,
+              "label": "Use"
+            },
+            {
+              "id": null,
+              "label": "Copy and change"
+            },
+            {
+              "id": "wfnew",
+              "label": "+ New workflow"
+            },
+            {
+              "id": "wfimport",
+              "label": "Import workflow"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "PDF Workflow Builder - Visual Pipeline | BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Repeat an equivalent multi-step document pipeline"
+    },
+    {
+      "tool": "Images to PDF",
+      "pareRoute": "#imagepdf:tabImagePdf",
+      "bentoRoute": "image-to-pdf",
+      "pare": {
+        "opened": true,
+        "title": "Images to PDF · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "image/jpeg,image/png,image/webp,image/heic,image/heif,.jpg,.jpeg,.png,.webp,.heic,.heif",
+          "controls": [
+            {
+              "id": "jpdrop",
+              "label": "Choose images JPEG, PNG, WebP or HEIC · tap to pick, or drop them here"
+            },
+            {
+              "id": "jpscan",
+              "label": "Open camera Take a photo of a page and adjust its edges."
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Images to PDF - BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Order; transparency; EXIF orientation"
+    },
+    {
+      "tool": "JPG to PDF",
+      "pareRoute": "#imagepdf:tabImagePdf",
+      "bentoRoute": "jpg-to-pdf",
+      "pare": {
+        "opened": true,
+        "title": "Images to PDF · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "image/jpeg,image/png,image/webp,image/heic,image/heif,.jpg,.jpeg,.png,.webp,.heic,.heif",
+          "controls": [
+            {
+              "id": "jpdrop",
+              "label": "Choose images JPEG, PNG, WebP or HEIC · tap to pick, or drop them here"
+            },
+            {
+              "id": "jpscan",
+              "label": "Open camera Take a photo of a page and adjust its edges."
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "JPG to PDF Converter Free - Turn Images into a PDF | BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Color and orientation; image fidelity"
+    },
+    {
+      "tool": "PNG to PDF",
+      "pareRoute": "#imagepdf:tabImagePdf",
+      "bentoRoute": "png-to-pdf",
+      "pare": {
+        "opened": true,
+        "title": "Images to PDF · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "image/jpeg,image/png,image/webp,image/heic,image/heif,.jpg,.jpeg,.png,.webp,.heic,.heif",
+          "controls": [
+            {
+              "id": "jpdrop",
+              "label": "Choose images JPEG, PNG, WebP or HEIC · tap to pick, or drop them here"
+            },
+            {
+              "id": "jpscan",
+              "label": "Open camera Take a photo of a page and adjust its edges."
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "PNG to PDF Converter Free Online | BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Alpha and image fidelity"
+    },
+    {
+      "tool": "Word to PDF",
+      "pareRoute": "/office-conversions.html",
+      "bentoRoute": "word-to-pdf",
+      "pare": {
+        "opened": true,
+        "title": "Choose your conversion · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Word to PDF Converter Free - DOCX to PDF Online | BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Microsoft Word reference; pagination and text"
+    },
+    {
+      "tool": "Excel to PDF",
+      "pareRoute": "/office-conversions.html",
+      "bentoRoute": "excel-to-pdf",
+      "pare": {
+        "opened": true,
+        "title": "Choose your conversion · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Excel to PDF Converter Free - XLSX to PDF Online | BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Print area; hidden cells; formula values"
+    },
+    {
+      "tool": "PowerPoint to PDF",
+      "pareRoute": "/office-conversions.html",
+      "bentoRoute": "powerpoint-to-pdf",
+      "pare": {
+        "opened": true,
+        "title": "Choose your conversion · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "PowerPoint to PDF - Convert PPTX, PPT to PDF - BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Fidelity; charts; slide size"
+    },
+    {
+      "tool": "PDF to JPG",
+      "pareRoute": "#images:tabImages",
+      "bentoRoute": "pdf-to-jpg",
+      "pare": {
+        "opened": true,
+        "title": "PDF to images · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": null,
+              "label": "Single PDF"
+            },
+            {
+              "id": null,
+              "label": "Batch PDFs · Pro"
+            },
+            {
+              "id": "idrop",
+              "label": "Choose a PDF PDF · choose or drop a file"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "PDF to JPG Converter Free - Convert PDF Pages to Images | BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Resolution; color; rotation"
+    },
+    {
+      "tool": "PDF to PNG",
+      "pareRoute": "#images:tabImages",
+      "bentoRoute": "pdf-to-png",
+      "pare": {
+        "opened": true,
+        "title": "PDF to images · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": null,
+              "label": "Single PDF"
+            },
+            {
+              "id": null,
+              "label": "Batch PDFs · Pro"
+            },
+            {
+              "id": "idrop",
+              "label": "Choose a PDF PDF · choose or drop a file"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "PDF to PNG Converter Free Online | BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Resolution; alpha; rotation"
+    },
+    {
+      "tool": "PDF to SVG",
+      "pareRoute": "/vector.html",
+      "bentoRoute": "pdf-to-svg",
+      "pare": {
+        "opened": true,
+        "title": "Image to SVG Maker · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "image/png,image/jpeg,image/webp,image/gif,image/bmp,image/avif,.png,.jpg,.jpeg,.webp,.gif,.bmp,.avif",
+          "controls": [
+            {
+              "id": null,
+              "label": "Open a picture"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "PDF to SVG - BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Vector/text semantics and independent render"
+    },
+    {
+      "tool": "Extract images",
+      "pareRoute": "#extract-images:extractDialog",
+      "bentoRoute": "extract-images",
+      "pare": {
+        "opened": true,
+        "title": "Extract images · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": "extractChoose",
+              "label": "Choose a PDFPDF files · tap to choose, or drop one here"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Extract Images from PDF - BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Embedded assets and image masks"
+    },
+    {
+      "tool": "PDF to Excel",
+      "pareRoute": "#pdf-excel:tabExcel",
+      "bentoRoute": "pdf-to-excel",
+      "pare": {
+        "opened": true,
+        "title": "PDF to Excel · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": ".pdf,application/pdf",
+          "controls": [
+            {
+              "id": null,
+              "label": "Choose a PDFTap to pick a file, or drop one here"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "PDF to Excel Converter Free - PDF to XLSX Online | BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Cells; merged headers; numerical values"
+    },
+    {
+      "tool": "Extract tables",
+      "pareRoute": "#pdf-excel:tabExcel",
+      "bentoRoute": "extract-tables",
+      "pare": {
+        "opened": true,
+        "title": "PDF to Excel · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": ".pdf,application/pdf",
+          "controls": [
+            {
+              "id": null,
+              "label": "Choose a PDFTap to pick a file, or drop one here"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Extract PDF Tables - BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Headers; rows; values; formats"
+    },
+    {
+      "tool": "PDF to Word",
+      "pareRoute": "#pdf-word:tabToWord",
+      "bentoRoute": "pdf-to-word",
+      "pare": {
+        "opened": true,
+        "title": "PDF to Word · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": "twdrop",
+              "label": "Choose a PDF PDF · choose or drop a file"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "PDF to Word Converter Free - PDF to DOCX Online | BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Paragraphs; tables; links; layout"
+    },
+    {
+      "tool": "OCR",
+      "pareRoute": "#ocr:tabOcr",
+      "bentoRoute": "ocr-pdf",
+      "pare": {
+        "opened": true,
+        "title": "OCR · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": "ocdrop",
+              "label": "Choose a PDF PDF · choose or drop a file"
+            },
+            {
+              "id": "oclang",
+              "label": "EnglishFrenchGermanItalianSpanishChinese (Simplified)Japanese"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "OCR PDF Free Online - Make Scanned PDFs Searchable | BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Text accuracy; reading order; overlay alignment"
+    },
+    {
+      "tool": "Compress",
+      "pareRoute": "#compress:tabCompress",
+      "bentoRoute": "compress-pdf",
+      "pare": {
+        "opened": true,
+        "title": "Compress · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": null,
+              "label": "Single PDF"
+            },
+            {
+              "id": null,
+              "label": "Batch · Pro"
+            },
+            {
+              "id": "drop",
+              "label": "Choose a PDF PDF · choose or drop a file"
+            },
+            {
+              "id": null,
+              "label": "High quality"
+            },
+            {
+              "id": null,
+              "label": "Balanced"
+            },
+            {
+              "id": null,
+              "label": "Smallest"
+            },
+            {
+              "id": null,
+              "label": "Size limit"
+            },
+            {
+              "id": null,
+              "label": "Lossless"
+            },
+            {
+              "id": "go",
+              "label": "Compress PDF"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Compress PDF Online Free - Reduce PDF Size Up to 90% | BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Bytes at equal visual quality; text, links and forms"
+    },
+    {
+      "tool": "Repair",
+      "pareRoute": "#protect:tabProtect",
+      "bentoRoute": "repair-pdf",
+      "pare": {
+        "opened": true,
+        "title": "Protect · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": "ptdrop",
+              "label": "Choose a PDF PDF · choose or drop a file"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Repair PDF - BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Benign malformed xref recovery; output validity"
+    },
+    {
+      "tool": "Protect",
+      "pareRoute": "#protect:tabProtect",
+      "bentoRoute": "protect-pdf",
+      "pare": {
+        "opened": true,
+        "title": "Protect · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": "ptdrop",
+              "label": "Choose a PDF PDF · choose or drop a file"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Password Protect PDF Free - Encrypt a PDF Online | BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Open with test password; content preservation"
+    },
+    {
+      "tool": "Unlock",
+      "pareRoute": "#protect:tabProtect",
+      "bentoRoute": "unlock-pdf",
+      "pare": {
+        "opened": true,
+        "title": "Protect · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": "ptdrop",
+              "label": "Choose a PDF PDF · choose or drop a file"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Unlock PDF Free - Remove a PDF Password Online | BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Correct test password; successful reopen"
+    },
+    {
+      "tool": "Handwritten signature",
+      "pareRoute": "#sign:tabAnnotate",
+      "bentoRoute": "sign-pdf",
+      "pare": {
+        "opened": true,
+        "title": "Sign · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": "adrop",
+              "label": "Choose a PDF to sign PDF · choose or drop a file"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Sign PDF Online Free - Add Your Signature to a PDF | BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Appearance placement and output structure"
+    },
+    {
+      "tool": "Digital signature",
+      "pareRoute": "#dsign:tabDsign",
+      "bentoRoute": "digital-sign-pdf",
+      "pare": {
+        "opened": true,
+        "title": "Digital signature · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": "dsdrop",
+              "label": "Choose a PDF to digitally sign PDF · choose or drop a file"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Digital Signature PDF Online Free - Add Cryptographic Signature | BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Generated test identity; independent validation"
+    },
+    {
+      "tool": "Validate signature",
+      "pareRoute": "#dsign:tabDsign",
+      "bentoRoute": "validate-signature-pdf",
+      "pare": {
+        "opened": true,
+        "title": "Digital signature · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": "dsdrop",
+              "label": "Choose a PDF to digitally sign PDF · choose or drop a file"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Validate PDF Signature Online Free - Verify Digital Signatures | BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Valid and changed synthetic signed PDFs"
+    },
+    {
+      "tool": "Edit metadata",
+      "pareRoute": "#details:tabDetails",
+      "bentoRoute": "edit-metadata",
+      "pare": {
+        "opened": true,
+        "title": "Document details · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": ".pdf,application/pdf",
+          "controls": [
+            {
+              "id": "dtdrop",
+              "label": "Choose a PDF PDF · choose or drop a file"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Edit PDF Metadata - BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Unicode changes; metadata preservation"
+    },
+    {
+      "tool": "Remove metadata",
+      "pareRoute": "#details:tabDetails",
+      "bentoRoute": "remove-metadata",
+      "pare": {
+        "opened": true,
+        "title": "Document details · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": ".pdf,application/pdf",
+          "controls": [
+            {
+              "id": "dtdrop",
+              "label": "Choose a PDF PDF · choose or drop a file"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Remove Metadata - Strip Hidden Data from PDF - BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Info and XMP removal; preserved pages"
+    },
+    {
+      "tool": "Sanitize PDF",
+      "pareRoute": "/scrub.html",
+      "bentoRoute": "sanitize-pdf",
+      "pare": {
+        "opened": true,
+        "title": "Remove metadata · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "image/jpeg,image/png,image/webp,application/pdf,.docx,.xlsx,.pptx",
+          "controls": [
+            {
+              "id": "choose",
+              "label": "Choose filesPhotos, PDFs or Office files · tap to pick, or drop them h"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "Sanitize PDF - Remove Sensitive Content - BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Remove synthetic metadata and comments"
+    },
+    {
+      "tool": "PDF/A",
+      "pareRoute": "#pdfa:tabPdfa",
+      "bentoRoute": "pdf-to-pdfa",
+      "pare": {
+        "opened": true,
+        "title": "PDF/A archive · Pare PDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": true,
+          "fileInputAccept": "application/pdf,.pdf",
+          "controls": [
+            {
+              "id": "padrop",
+              "label": "Choose a PDF PDF · choose or drop a file"
+            },
+            {
+              "id": "pavpick",
+              "label": "Choose a PDF to check"
+            }
+          ]
+        }
+      },
+      "bento": {
+        "opened": true,
+        "title": "PDF to PDF/A - Convert PDF for Long-term Archiving - BentoPDF",
+        "ui": {
+          "horizontalOverflowPx": 0,
+          "hasFileInput": false,
+          "fileInputAccept": null,
+          "controls": []
+        }
+      },
+      "verification": "Validate PDF/A-2b with veraPDF; text and pixels"
+    }
+  ]
+}
